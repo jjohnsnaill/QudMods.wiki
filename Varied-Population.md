@@ -1,22 +1,31 @@
-# New Creatures
-<details><summary>
-
-## Hungering Tar</summary>
+# New Content
+<details><summary>Hungering Tar</summary>
 <img src="https://github.com/jjohnsnaill/QudMods/blob/main/Wiki/tarjell.png" width="64">
 
 Hungering tar is found in tarry biomes and the Asphalt Mines.
-
-They spread asphalt wherever they move, and have Hook and Drag.
+<br>They spread asphalt wherever they move, and have Hook and Drag.
 </details>
-<details><summary>
+<details><summary>Dune Wraiths</summary>
+<img src="https://github.com/jjohnsnaill/QudMods/blob/main/Wiki/dunewraith.png" width="64">
 
-## Legendary Trolls</summary>
+Dune wraiths are found in the salt desert, only emerging in large groups at night or while lost.
+</details>
+<details><summary>Gastrohogs</summary>
+<img src="https://github.com/jjohnsnaill/QudMods/blob/main/Wiki/truffleboar.png" width="64">
+
+<i>Blankets of matted fur coat the rotund silhouette. Culinary prowess has expanded its pig-form to the evolutionary conclusion; the hog is massive.</i>
+
+Gastrohogs are occasionally found in the jungle and deep jungle.
+<br>They have a random, infinite metabolizing effect, and start with 1 luminous hoarshroom.
+</details>
+<details><summary>Legendary Trolls</summary>
 <img src="https://github.com/jjohnsnaill/QudMods/blob/main/Wiki/troll.png" width="64"><img src="https://github.com/jjohnsnaill/QudMods/blob/main/Wiki/elementaltroll.png" width="64">
 
-Legendary trolls are encountered 11+ strata deep at a 4% chance per zone, or in their lairs in the mountains.
+<i>A hoary humanoid slumps beneath the weight of their broad and cragged back. Fibers of unkempt hair enswathe the great pale shoulder-rocks, and rumpled lids lay half-shut over the discs of their sluggish eyes.</i>
 
-Their level scales with zone tier, and have various abilities based on their title. Some titles change their appearance.
-<details><summary>Titles</summary>
+Legendary trolls are encountered 11+ strata deep at a 4% chance per zone, or in their lairs in the mountains.
+<br>Their level scales with zone tier, and have various abilities based on their title. Some titles change their appearance.
+<ul><details><summary>Titles</summary>
 <table>
 <tr><td>Who Duets with Flame</td><td>Flaming Ray, Pyrokinesis and/or Fire Breath
 <br>OR
@@ -26,22 +35,188 @@ Their level scales with zone tier, and have various abilities based on their tit
 <tr><td>Who Splits the Earth</td><td>Two-handed or gigantic cudgel, various cudgel skills</td></tr>
 <tr><td>Who Yearns for Knowledge</td><td>Various artifacts</td></tr>
 <tr><td>Who Follows the Windy Path</td><td>Tactics, Longstrider, Charge, Acrobatics, Spry
-<tr><td>Who Mastered the Art</td><td>Two-handed or gigantic long blade, various long blade skills</td></tr>
 <br>Wings 10 and Jump; or Heightened Quickness 10 and Adrenal Control 10</td></tr>
+<tr><td>Who Mastered the Art</td><td>Two-handed or gigantic long blade, various long blade skills</td></tr>
 </table>
+</details></ul>
 </details>
+<details><summary>Sky Encounters</summary>
+<img src="https://wiki.cavesofqud.com/images/d/d5/Glowcrow.png" width="64"><img src="https://wiki.cavesofqud.com/images/2/27/Glowmoth.png" width="64">
+
+Various flying creatures can now be found in the sky, should you have access to it via random villages, the Tomb of the Eaters, or Chavvah.
+<br>There may even be secrets above certain places...
 </details>
 
 # Populations
-<details><summary>
-
-## Deep Asphalt Mines</summary>
+<details><summary>Asphalt Mines</summary>
 <table>
-<tr><td><img src="https://wiki.cavesofqud.com/images/2/24/Great_magma_crab.png" width="32"> great magma crab</td><td>90%</td><td>2-6</td></tr>
-<tr><td><img src="https://github.com/jjohnsnaill/QudMods/blob/main/Wiki/volcanicsnail.png" width="32"> volcanic snail</td><td>90%</td><td>1-3</td></tr>
-<tr><td><img src="https://wiki.cavesofqud.com/images/6/61/Red_jell.png" width="32"> red jell</td><td>30%</td><td>1-2</td></tr>
-<tr><td>Ants</td><td>90%</td></tr>
-<tr><td><img src="https://wiki.cavesofqud.com/images/0/05/Fire_ant.png" width="32"><img src="https://wiki.cavesofqud.com/images/a/a6/Worker_ant.png" width="32"> fire ant/worker ant</td><td>2/3</td><td>4-8 (2-4 with queen)</td></tr>
-<tr><td><img src="https://wiki.cavesofqud.com/images/1/14/Fire_ant_queen.png" width="32"> fire ant queen</td><td>1/3</td><td>1</td></tr>
+<tr>
+<td>
+<img src="https://github.com/jjohnsnaill/QudMods/blob/main/Wiki/tarjell.png" width="32"> hungering tar
+</td>
+<td>90%</td>
+<td>5-10</td>
+</tr>
+
+<tr>
+<td>
+<img src="https://wiki.cavesofqud.com/images/3/34/Eyeless_crab.png" width="32"> eyeless crab
+</td>
+<td>90%</td>
+<td>5-10</td>
+</tr>
+
+<tr>
+<td>
+<img src="https://wiki.cavesofqud.com/images/0/03/Fire_snout.png" width="32"> fire snout
+</td>
+<td>75%</td>
+<td>3-5</td>
+</tr>
+
+<tr>
+<td>
+<img src="https://wiki.cavesofqud.com/images/f/fa/Albino_ape.png" width="32"> albino ape
+</td>
+<td>40%</td>
+<td>1-2</td>
+</tr>
+
+<tr>
+<td>
+<img src="https://wiki.cavesofqud.com/images/5/5b/Eyeless_king_crab.png" width="32"> eyeless king crab
+</td>
+<td>5%</td>
+<td>1</td>
+</tr>
+
+<tr>
+<td>
+Uncommon
+</td>
+<td>30%</td>
+<td>1</td>
+</tr>
 </table>
+
+<ul><table>
+<tr>
+<td>
+<img src="https://wiki.cavesofqud.com/images/e/eb/Drillbot.png" width="32"> drillbot
+</td>
+<td>40</td>
+<td>1-3</td>
+</tr>
+
+<tr>
+<td>
+<img src="https://wiki.cavesofqud.com/images/d/d0/Quillipede.png" width="32"> quillipede
+</td>
+<td>20</td>
+<td>1-3</td>
+</tr>
+
+<tr>
+<td>
+<img src="https://wiki.cavesofqud.com/images/6/6a/Humor.png" width="32"> humor
+</td>
+<td>20</td>
+<td>1</td>
+</tr>
+
+<tr>
+<td>
+Cragmensch
+</td>
+<td>10</td>
+<td>1</td>
+</tr>
+</table>
+
+<ul><table>
+<tr>
+<td>
+<img src="https://wiki.cavesofqud.com/images/0/0a/Cragmensch_brainer.png" width="32"> cragmensch brainer
+</td>
+<td>100%</td>
+<td>1-3</td>
+</tr>
+
+<tr>
+<td>
+<img src="https://wiki.cavesofqud.com/images/2/26/Cragmensch_boulderer.png" width="32"> cragmensch boulderer
+</td>
+<td>100%</td>
+<td>1-3</td>
+</tr>
+
+<tr>
+<td>
+<img src="https://wiki.cavesofqud.com/images/f/f3/Cragmensch_luminary.png" width="32"> cragmensch luminary
+</td>
+<td>60%</td>
+<td>1</td>
+</tr>
+
+<tr>
+<td>
+<img src="https://wiki.cavesofqud.com/images/b/b3/Chest.png" width="32"> chest (tier 3)
+</td>
+<td>50%</td>
+<td>1</td>
+</tr>
+</table></ul></ul>
+</details>
+<details><summary>Deep Asphalt Mines</summary>
+<table>
+<tr>
+<td>
+<img src="https://wiki.cavesofqud.com/images/2/24/Great_magma_crab.png" width="32"> great magma crab
+</td>
+<td>90%</td>
+<td>2-6</td>
+</tr>
+
+<tr>
+<td>
+<img src="https://github.com/jjohnsnaill/QudMods/blob/main/Wiki/volcanicsnail.png" width="32"> volcanic snail
+</td>
+<td>90%</td>
+<td>1-3</td>
+</tr>
+
+<tr>
+<td>
+<img src="https://wiki.cavesofqud.com/images/6/61/Red_jell.png" width="32"> red jell
+</td>
+<td>30%</td>
+<td>1-2</td>
+</tr>
+
+<tr>
+<td>
+Ants
+</td>
+<td>90%</td>
+<td>1</td>
+</tr>
+</table>
+
+<ul><table>
+<tr>
+<td>
+<img src="https://wiki.cavesofqud.com/images/0/05/Fire_ant.png" width="32"><img src="https://wiki.cavesofqud.com/images/a/a6/Worker_ant.png" width="32"> fire ant/worker ant
+</td>
+<td>2/3</td>
+<td>4-8</td>
+</tr>
+<tr>
+<td>
+<img src="https://wiki.cavesofqud.com/images/0/05/Fire_ant.png" width="32"><img src="https://wiki.cavesofqud.com/images/a/a6/Worker_ant.png" width="32"> fire ant/worker ant
+<br><img src="https://wiki.cavesofqud.com/images/1/14/Fire_ant_queen.png" width="32"> fire ant queen
+</td>
+<td>1/3</td>
+<td>2-4<br>1</td>
+</tr>
+</table></ul>
 </details>
