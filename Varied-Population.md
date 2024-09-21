@@ -55,7 +55,7 @@ USE THIS AS A TEMPLATE -->
  | $\textsf{\color{#eeff5e}{AG}}$ $\textsf{\color{#76cdec}{17}}$ <sup>(16-19)</sup> | $\textsf{\color{#0bc100}{WI}}$ $\textsf{\color{#76cdec}{15}}$ <sup>(14-17)</sup> | $\textsf{\color{#a5bcc5}{MS}}$ 100 |
  | $\textsf{\color{#ff7676}{TO}}$ $\textsf{\color{#76cdec}{19}}$ <sup>(18-21)</sup> | $\textsf{\color{#f44bff}{EG}}$ $\textsf{\color{#76cdec}{15}}$ <sup>(14-17)</sup> | $\textsf{\color{#a5bcc5}{MA}}$ 3 <sup>(3-4)</sup> |
 
-| LEVEL $\textsf{\color{#76cdec}{14}}$ | FACTION $\textsf{\color{#76cdec}{worms}}$ |
+| LEVEL $\textsf{\color{#76cdec}{14}}$ | FACTION $\textsf{\color{#76cdec}{mollusks}}$ |
 | :---: | :---: |
 | $\textsf{\color{#a5bcc5}{ACID RES}}$ 0 | $\textsf{\color{#a5bcc5}{ELEC RES}}$ 0 |
 | $\textsf{\color{#a5bcc5}{COLD RES}}$ 0 | $\textsf{\color{#a5bcc5}{HEAT RES}}$ 0 |
