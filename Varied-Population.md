@@ -6,7 +6,7 @@
 
 <i> "Currently, this creature lacks a proper description. Until then, this temporary string of sentences will fill the void that is this wiki entry." </i>
 
- |<img width=30/> ❤️X <img width=30/>|<img width=30/> 🔷X <img width=30/>|<img width=30/> ⚫-1 <img width=30/>|
+ |<img width=30/> ❤️X <img width=30/>|<img width=30/> 🔷X <img width=30/>|<img width=30/> ⚫X <img width=30/>|
  | :---: | :---: | :---: |
  | ST $\textsf{\color{#76cdec}{X}}$ <sup>(X-X)</sup> | $\textsf{\color{#637dff}{IN}}$ $\textsf{\color{#76cdec}{XX}}$ | $\textsf{\color{#a5bcc5}{QN}}$ 100 | 
  | $\textsf{\color{#eeff5e}{AG}}$ $\textsf{\color{#76cdec}{XX}}$ <sup>(XX-XX)</sup>  | $\textsf{\color{#0bc100}{WI}}$ $\textsf{\color{#76cdec}{XX}}$ | $\textsf{\color{#a5bcc5}{MS}}$ 100 |
@@ -38,7 +38,7 @@ USE THIS AS A TEMPLATE -->
 
 <i> "Currently, this creature lacks a proper description. Until then, this temporary string of sentences will fill the void that is this wiki entry." </i>
 
- |<img width=30/>❤️30<img width=30/>|<img width=30/>🔷3<img width=30/>|<img width=30/>⚫0<sup>(0-1)</sup><img width=30/>|
+ |<img width=30/>❤️30<img width=30/>|<img width=30/>🔷3<img width=30/>|<img width=30/>⚫0<sup>(-1-0)</sup><img width=30/>|
  | :---: | :---: | :---: |
  | ST $\textsf{\color{#76cdec}{26}}$ <sup>(22-30)</sup> | $\textsf{\color{#637dff}{IN}}$ $\textsf{\color{#76cdec}{01}}$ | $\textsf{\color{#a5bcc5}{QN}}$ 100 | 
  | $\textsf{\color{#eeff5e}{AG}}$ $\textsf{\color{#76cdec}{04}}$ <sup>(03-05)</sup>  | $\textsf{\color{#0bc100}{WI}}$ $\textsf{\color{#76cdec}{01}}$ | $\textsf{\color{#a5bcc5}{MS}}$ 100 |
