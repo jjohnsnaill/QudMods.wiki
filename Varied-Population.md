@@ -26,6 +26,13 @@
 | $\textsf{\color{#76cdec}{Endurance Swimming}}$ |
 | $\textsf{\color{#76cdec}{Submersion}}$ |
 
+| LOCATION |
+| :----: |
+| $\textsf{\color{#76cdec}{Asphalt Mines}}$ |
+| $\textsf{\color{#76cdec}{Tarry Biome}}$ |
+
+``Hungering Tar is an ooze found in tarry biomes and the Asphalt Mines. It submerges in asphalt pools, waiting to hook in its victims to a slow defeat. It spreads asphalt wherever it moves and whenever it is defeated. It has resistance to heat attacks``
+
 </div>
 
 </details>
