@@ -6,18 +6,18 @@
 
 <i> "Currently, this creature lacks a proper description. Until then, this temporary string of sentences will fill the void that is this wiki entry." </i>
 
- |<img width=30/> ❤️X <img width=30/>|<img width=30/> 🔷X <img width=30/>|<img width=30/> ⚫X <img width=30/>|
+ |<img width=30/> ❤️X <img width=30/>|<img width=30/> 🔷X <img width=30/>|<img width=30/> ⚫X <sup>(XX-XX)</sup><img width=30/>|
  | :---: | :---: | :---: |
- | ST $\textsf{\color{#76cdec}{X}}$ <sup>(X-X)</sup> | $\textsf{\color{#637dff}{IN}}$ $\textsf{\color{#76cdec}{XX}}$ | $\textsf{\color{#a5bcc5}{QN}}$ 100 | 
- | $\textsf{\color{#eeff5e}{AG}}$ $\textsf{\color{#76cdec}{XX}}$ <sup>(XX-XX)</sup>  | $\textsf{\color{#0bc100}{WI}}$ $\textsf{\color{#76cdec}{XX}}$ | $\textsf{\color{#a5bcc5}{MS}}$ 100 |
- | $\textsf{\color{#ff7676}{TO}}$ $\textsf{\color{#76cdec}{XX}}$ <sup>(XX-XX)</sup> | $\textsf{\color{#f44bff}{EG}}$ $\textsf{\color{#76cdec}{XX}}$ | $\textsf{\color{#a5bcc5}{MA}}$ -4 |
+ | ST $\textsf{\color{#76cdec}{XX}}$ <sup>(XX-XX)</sup> | $\textsf{\color{#637dff}{IN}}$ $\textsf{\color{#76cdec}{XX}}$ <sup>(XX-XX)</sup> | $\textsf{\color{#a5bcc5}{QN}}$ 100 | 
+ | $\textsf{\color{#eeff5e}{AG}}$ $\textsf{\color{#76cdec}{XX}}$ <sup>(XX-XX)</sup> | $\textsf{\color{#0bc100}{WI}}$ $\textsf{\color{#76cdec}{XX}}$ <sup>(XX-XX)</sup> | $\textsf{\color{#a5bcc5}{MS}}$ 100 |
+ | $\textsf{\color{#ff7676}{TO}}$ $\textsf{\color{#76cdec}{XX}}$ <sup>(XX-XX)</sup> | $\textsf{\color{#f44bff}{EG}}$ $\textsf{\color{#76cdec}{XX}}$ <sup>(XX-XX)</sup> | $\textsf{\color{#a5bcc5}{MA}}$ X <sup>(XX-XX)</sup> |
 
 | LEVEL $\textsf{\color{#76cdec}{X}}$ | FACTION $\textsf{\color{#76cdec}{X}}$ |
 | :---: | :---: |
 | $\textsf{\color{#a5bcc5}{ACID RES}}$ 0 | $\textsf{\color{#a5bcc5}{ELEC RES}}$ 0 |
 | $\textsf{\color{#a5bcc5}{COLD RES}}$ 0 | $\textsf{\color{#a5bcc5}{HEAT RES}}$ 0 |
 
-| SKILLS |
+| ABILITIES |
 | :----: |
 | $\textsf{\color{#76cdec}{X}}$ |
 
@@ -38,7 +38,7 @@ USE THIS AS A TEMPLATE -->
 
 <i> "Currently, this creature lacks a proper description. Until then, this temporary string of sentences will fill the void that is this wiki entry." </i>
 
- |<img width=30/>❤️30<img width=30/>|<img width=30/>🔷3<img width=30/>|<img width=30/>⚫-1 <sup>(-1-0)</sup><img width=30/>|
+ |<img width=30/>❤️30<img width=30/>|<img width=30/>🔷3<img width=30/>|<img width=30/>⚫0 <sup>(-1-0)</sup><img width=30/>|
  | :---: | :---: | :---: |
  | ST $\textsf{\color{#76cdec}{26}}$ <sup>(22-30)</sup> | $\textsf{\color{#637dff}{IN}}$ $\textsf{\color{#76cdec}{01}}$ | $\textsf{\color{#a5bcc5}{QN}}$ 100 | 
  | $\textsf{\color{#eeff5e}{AG}}$ $\textsf{\color{#76cdec}{04}}$ <sup>(03-05)</sup>  | $\textsf{\color{#0bc100}{WI}}$ $\textsf{\color{#76cdec}{01}}$ | $\textsf{\color{#a5bcc5}{MS}}$ 100 |
@@ -49,11 +49,10 @@ USE THIS AS A TEMPLATE -->
 | $\textsf{\color{#a5bcc5}{ACID RES}}$ 0 | $\textsf{\color{#a5bcc5}{ELEC RES}}$ 0 |
 | $\textsf{\color{#a5bcc5}{COLD RES}}$ 0 | $\textsf{\color{#a5bcc5}{HEAT RES}}$ 40 |
 
-| SKILLS |
+| ABILITIES |
 | :----: |
-| $\textsf{\color{#76cdec}{Axe}}$ |
 | $\textsf{\color{#76cdec}{Hook and Drag}}$ |
-| $\textsf{\color{#76cdec}{Endurance Swimming}}$ |
+| $\textsf{\color{#76cdec}{Swimming}}$ |
 | $\textsf{\color{#76cdec}{Submersion}}$ |
 
 | LOCATION |
@@ -84,7 +83,7 @@ USE THIS AS A TEMPLATE -->
 | $\textsf{\color{#a5bcc5}{ACID RES}}$ 0 | $\textsf{\color{#a5bcc5}{ELEC RES}}$ -50 |
 | $\textsf{\color{#a5bcc5}{COLD RES}}$ 25 | $\textsf{\color{#a5bcc5}{HEAT RES}}$ 25 |
 
-| SKILLS |
+| ABILITIES |
 | :----: |
 | $\textsf{\color{#76cdec}{Dark Vision}}$ (12) |
 
@@ -98,13 +97,41 @@ USE THIS AS A TEMPLATE -->
 </details>
 
 <details><summary>Gastrohogs</summary>
+<div align="center">
 <img src="https://github.com/jjohnsnaill/QudMods/blob/main/Wiki/truffleboar.png" width="64">
 
-<i>Blankets of matted fur coat the rotund silhouette. Culinary prowess has expanded its pig-form to the evolutionary conclusion; the hog is massive.</i>
+<i> "Blankets of matted fur coat the rotund silhouette. Culinary prowess has expanded its pig-form to the evolutionary conclusion; the hog is massive." </i>
 
-Gastrohogs are occasionally found in the jungle and deep jungle.
-<br>They have a random, infinite metabolizing effect, and start with 1 luminous hoarshroom.
+ |<img width=30/> ❤️70 <img width=30/>|<img width=30/> 🔷6 <img width=30/>|<img width=30/> ⚫6 <sup>(6-7)</sup> <img width=30/>|
+ | :---: | :---: | :---: |
+ | ST $\textsf{\color{#76cdec}{21}}$ <sup>(19-23)</sup> | $\textsf{\color{#637dff}{IN}}$ $\textsf{\color{#76cdec}{11}}$ <sup>(9-13)</sup> | $\textsf{\color{#a5bcc5}{QN}}$ 100 | 
+ | $\textsf{\color{#eeff5e}{AG}}$ $\textsf{\color{#76cdec}{18}}$ <sup>(17-19)</sup>  | $\textsf{\color{#0bc100}{WI}}$ $\textsf{\color{#76cdec}{11}}$ <sup>(9-13)</sup> | $\textsf{\color{#a5bcc5}{MS}}$ 100 |
+ | $\textsf{\color{#ff7676}{TO}}$ $\textsf{\color{#76cdec}{21}}$ <sup>(19-23)</sup> | $\textsf{\color{#f44bff}{EG}}$ $\textsf{\color{#76cdec}{11}}$ <sup>(9-13)</sup> | $\textsf{\color{#a5bcc5}{MA}}$ 1 <sup>(0-2)</sup> |
+
+| LEVEL $\textsf{\color{#76cdec}{19}}$ | FACTION $\textsf{\color{#76cdec}{swine}}$ |
+| :---: | :---: |
+| $\textsf{\color{#a5bcc5}{ACID RES}}$ 0 | $\textsf{\color{#a5bcc5}{ELEC RES}}$ 0 |
+| $\textsf{\color{#a5bcc5}{COLD RES}}$ 5 | $\textsf{\color{#a5bcc5}{HEAT RES}}$ 5 |
+
+| ABILITIES |
+| :----: |
+| $\textsf{\color{#76cdec}{Dark Vision}}$ (6) |
+| $\textsf{\color{#76cdec}{Thick Fur}}$ |
+| $\textsf{\color{#76cdec}{Bludgeon}}$ |
+| $\textsf{\color{#76cdec}{Slam}}$ |
+| $\textsf{\color{#76cdec}{Juicer}}$ |
+| $\textsf{\color{#76cdec}{Harvestry}}$ |
+
+| LOCATION |
+| :----: |
+| $\textsf{\color{#76cdec}{Jungle}}$ |
+| $\textsf{\color{#76cdec}{Deep Jungle}}$ |
+
+``Gastrohog is a swine found in jungles and deep jungles. It always has one random metabolizing effect that lasts indefinitely. They always have one luminous hoarshroom in their inventory, and may use it in combat. ``
+
+</div>
 </details>
+
 <details><summary>Legendary Trolls</summary>
 <img src="https://github.com/jjohnsnaill/QudMods/blob/main/Wiki/troll.png" width="64"><img src="https://github.com/jjohnsnaill/QudMods/blob/main/Wiki/elementaltroll.png" width="64">
 
