@@ -208,7 +208,7 @@ USE THIS AS A TEMPLATE -->
 | :----: |
 | $\textsf{\color{#76cdec}{Mountains}}$ |
 
-``Rock snail is a mollusk found in the mountains. It boasts a sturdy shell and a dazing strike.``
+``Rock snail is a mollusk found in the mountains. It boasts a sturdy shell and a dazing strike. Despite its speed, it can charge into the player if in reach.``
 
 </div>
 </details>
