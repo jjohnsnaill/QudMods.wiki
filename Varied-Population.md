@@ -91,12 +91,12 @@ USE THIS AS A TEMPLATE -->
 | :----: |
 | $\textsf{\color{#76cdec}{Salt Dunes}}$ |
 
-``Dune Wraith is a robot that ambushes the player at night in the salt dunes. They appear in groups of 4-6, making them especially dangerous early on when the player is weakest, as even one can be difficult to defeat. Make sure to rest until morning to avoid them if necessary.``
+``Dune Wraith is a robot that ambushes the player at night in the salt dunes. They appear in groups of 2-8, making them especially dangerous early on when the player is weakest, as even one can be difficult to defeat. Make sure to rest until morning to avoid them if necessary.``
 
 </div>
 </details>
 
-<details><summary>Gastrohogs</summary>
+<details><summary>Gastrohog</summary>
 <div align="center">
 <img src="https://github.com/jjohnsnaill/QudMods/blob/main/Wiki/truffleboar.png" width="64">
 
@@ -127,7 +127,7 @@ USE THIS AS A TEMPLATE -->
 | $\textsf{\color{#76cdec}{Jungle}}$ |
 | $\textsf{\color{#76cdec}{Deep Jungle}}$ |
 
-``Gastrohog is a swine found in jungles and deep jungles. It always has one random metabolizing effect that lasts indefinitely. They always have one luminous hoarshroom in their inventory, and may use it in combat. ``
+``Gastrohog is a swine found in jungles and deep jungles. It always has one random metabolizing effect that lasts indefinitely. They always have one luminous hoarshroom in their inventory, and may use it in combat.``
 
 </div>
 </details>
