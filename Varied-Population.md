@@ -45,7 +45,7 @@ USE THIS AS A TEMPLATE -->
 <details><summary>Banana Slug</summary>
 <div align="center">
 
-<img src="IMAGE" width="64">
+<img src="https://github.com/jjohnsnaill/QudMods/blob/main/Wiki/bananaslug.png" width="64">
 
 <i> "Currently, this creature lacks a proper description. Until then, this temporary string of sentences will fill the void that is this wiki entry." </i>
 
@@ -181,7 +181,7 @@ USE THIS AS A TEMPLATE -->
 <details><summary>Rock Snail</summary>
 <div align="center">
 
-<img src="IMAGE" width="64">
+<img src="https://github.com/jjohnsnaill/QudMods/blob/main/Wiki/rocksnail.png" width="64">
 
 <i> "Currently, this creature lacks a proper description. Until then, this temporary string of sentences will fill the void that is this wiki entry." </i>
 
