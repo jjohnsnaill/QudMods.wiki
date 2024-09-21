@@ -7,6 +7,7 @@ MA - 4 + WIL MODIFIER
 
 <!-- USE THIS AS A TEMPLATE
 
+<details><summary>X</summary>
 <div align="center">
 
 <img src="IMAGE" width="64">
@@ -34,40 +35,44 @@ MA - 4 + WIL MODIFIER
 
 ``GENERAL DESCRIPTION``
 
+</div>
+</details>
+
 USE THIS AS A TEMPLATE -->
 
 # Creatures
 
-<details><summary>Hungering Tar</summary>
+<details><summary>Banana Slug</summary>
 <div align="center">
 
-<img src="https://github.com/jjohnsnaill/QudMods/blob/main/Wiki/tarjell.png" width="64">
+<img src="IMAGE" width="64">
 
 <i> "Currently, this creature lacks a proper description. Until then, this temporary string of sentences will fill the void that is this wiki entry." </i>
 
- |<img width=30/>❤️30<img width=30/>|<img width=30/>🔷3<img width=30/>|<img width=30/>⚫0 <sup>(-1-0)</sup><img width=30/>|
+ |<img width=30/> ❤️28 <img width=30/>|<img width=30/> 🔷4 <img width=30/>|<img width=30/> ⚫12 <sup>(11-13)</sup><img width=30/>|
  | :---: | :---: | :---: |
- | ST $\textsf{\color{#76cdec}{26}}$ <sup>(22-30)</sup> | $\textsf{\color{#637dff}{IN}}$ $\textsf{\color{#76cdec}{01}}$ | $\textsf{\color{#a5bcc5}{QN}}$ 100 | 
- | $\textsf{\color{#eeff5e}{AG}}$ $\textsf{\color{#76cdec}{04}}$ <sup>(03-05)</sup>  | $\textsf{\color{#0bc100}{WI}}$ $\textsf{\color{#76cdec}{01}}$ | $\textsf{\color{#a5bcc5}{MS}}$ 100 |
- | $\textsf{\color{#ff7676}{TO}}$ $\textsf{\color{#76cdec}{15}}$ <sup>(14-17)</sup> | $\textsf{\color{#f44bff}{EG}}$ $\textsf{\color{#76cdec}{01}}$ | $\textsf{\color{#a5bcc5}{MA}}$ -4 |
+ | ST $\textsf{\color{#76cdec}{20}}$ <sup>(18-22)</sup> | $\textsf{\color{#637dff}{IN}}$ $\textsf{\color{#76cdec}{20}}$ <sup>(18-22)</sup> | $\textsf{\color{#a5bcc5}{QN}}$ 100 | 
+ | $\textsf{\color{#eeff5e}{AG}}$ $\textsf{\color{#76cdec}{17}}$ <sup>(16-19)</sup> | $\textsf{\color{#0bc100}{WI}}$ $\textsf{\color{#76cdec}{15}}$ <sup>(14-17)</sup> | $\textsf{\color{#a5bcc5}{MS}}$ 100 |
+ | $\textsf{\color{#ff7676}{TO}}$ $\textsf{\color{#76cdec}{19}}$ <sup>(18-21)</sup> | $\textsf{\color{#f44bff}{EG}}$ $\textsf{\color{#76cdec}{15}}$ <sup>(14-17)</sup> | $\textsf{\color{#a5bcc5}{MA}}$ 3 <sup>(3-4)</sup> |
 
-| LEVEL $\textsf{\color{#76cdec}{8}}$ | FACTION $\textsf{\color{#76cdec}{oozes}}$ |
+| LEVEL $\textsf{\color{#76cdec}{14}}$ | FACTION $\textsf{\color{#76cdec}{worms}}$ |
 | :---: | :---: |
 | $\textsf{\color{#a5bcc5}{ACID RES}}$ 0 | $\textsf{\color{#a5bcc5}{ELEC RES}}$ 0 |
-| $\textsf{\color{#a5bcc5}{COLD RES}}$ 0 | $\textsf{\color{#a5bcc5}{HEAT RES}}$ 40 |
+| $\textsf{\color{#a5bcc5}{COLD RES}}$ 0 | $\textsf{\color{#a5bcc5}{HEAT RES}}$ 0 |
 
 | ABILITIES |
 | :----: |
-| $\textsf{\color{#76cdec}{Hook and Drag}}$ |
-| $\textsf{\color{#76cdec}{Swimming}}$ |
-| $\textsf{\color{#76cdec}{Submersion}}$ |
+| $\textsf{\color{#76cdec}{Psychometry}}$ (8) |
+| $\textsf{\color{#76cdec}{Dark Vision}}$ (3) |
+| $\textsf{\color{#76cdec}{Dodge}}$ |
+| $\textsf{\color{#76cdec}{Tumble}}$ |
+| $\textsf{\color{#76cdec}{Juke}}$ |
 
 | LOCATION |
 | :----: |
-| $\textsf{\color{#76cdec}{Asphalt Mines}}$ |
-| $\textsf{\color{#76cdec}{Tarry Biome}}$ |
+| $\textsf{\color{#76cdec}{Banana Grove}}$ |
 
-``Hungering Tar is an ooze found in tarry biomes and the Asphalt Mines. It submerges in asphalt pools, waiting to hook in its victims into a slow defeat. It spreads asphalt wherever it moves and whenever it is defeated. It has resistance to heat attacks.``
+``Banana slug is a worm found in banana groves. Due to their high DV and agility-based skills, they can be difficult to kill, especially early on. Practice caution if farming in banana groves early.``
 
 </div>
 </details>
@@ -138,6 +143,42 @@ USE THIS AS A TEMPLATE -->
 
 </div>
 </details>
+
+<details><summary>Hungering Tar</summary>
+<div align="center">
+
+<img src="https://github.com/jjohnsnaill/QudMods/blob/main/Wiki/tarjell.png" width="64">
+
+<i> "Currently, this creature lacks a proper description. Until then, this temporary string of sentences will fill the void that is this wiki entry." </i>
+
+ |<img width=30/>❤️30<img width=30/>|<img width=30/>🔷3<img width=30/>|<img width=30/>⚫0 <sup>(-1-0)</sup><img width=30/>|
+ | :---: | :---: | :---: |
+ | ST $\textsf{\color{#76cdec}{26}}$ <sup>(22-30)</sup> | $\textsf{\color{#637dff}{IN}}$ $\textsf{\color{#76cdec}{01}}$ | $\textsf{\color{#a5bcc5}{QN}}$ 100 | 
+ | $\textsf{\color{#eeff5e}{AG}}$ $\textsf{\color{#76cdec}{04}}$ <sup>(03-05)</sup>  | $\textsf{\color{#0bc100}{WI}}$ $\textsf{\color{#76cdec}{01}}$ | $\textsf{\color{#a5bcc5}{MS}}$ 100 |
+ | $\textsf{\color{#ff7676}{TO}}$ $\textsf{\color{#76cdec}{15}}$ <sup>(14-17)</sup> | $\textsf{\color{#f44bff}{EG}}$ $\textsf{\color{#76cdec}{01}}$ | $\textsf{\color{#a5bcc5}{MA}}$ -4 |
+
+| LEVEL $\textsf{\color{#76cdec}{8}}$ | FACTION $\textsf{\color{#76cdec}{oozes}}$ |
+| :---: | :---: |
+| $\textsf{\color{#a5bcc5}{ACID RES}}$ 0 | $\textsf{\color{#a5bcc5}{ELEC RES}}$ 0 |
+| $\textsf{\color{#a5bcc5}{COLD RES}}$ 0 | $\textsf{\color{#a5bcc5}{HEAT RES}}$ 40 |
+
+| ABILITIES |
+| :----: |
+| $\textsf{\color{#76cdec}{Hook and Drag}}$ |
+| $\textsf{\color{#76cdec}{Swimming}}$ |
+| $\textsf{\color{#76cdec}{Submersion}}$ |
+
+| LOCATION |
+| :----: |
+| $\textsf{\color{#76cdec}{Asphalt Mines}}$ |
+| $\textsf{\color{#76cdec}{Tarry Biome}}$ |
+
+``Hungering Tar is an ooze found in tarry biomes and the Asphalt Mines. It submerges in asphalt pools, waiting to hook in its victims into a slow defeat. It spreads asphalt wherever it moves and whenever it is defeated. It has resistance to heat attacks.``
+
+</div>
+</details>
+
+
 
 <details><summary>Legendary Trolls</summary>
 <img src="https://github.com/jjohnsnaill/QudMods/blob/main/Wiki/troll.png" width="64"><img src="https://github.com/jjohnsnaill/QudMods/blob/main/Wiki/elementaltroll.png" width="64">
