@@ -1,3 +1,10 @@
+<!-- CALCULATIONS
+DV - 6 + AGI MODIFIER
+MA - 4 + WIL MODIFIER
+(x-16)/2 ROUNDED UP   (negative modifier)
+(x-16)/2 ROUNDED DOWN (positive modifier)
+-->
+
 <!-- USE THIS AS A TEMPLATE
 
 <div align="center">
