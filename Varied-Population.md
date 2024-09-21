@@ -178,7 +178,40 @@ USE THIS AS A TEMPLATE -->
 </div>
 </details>
 
+<details><summary>Rock Snail</summary>
+<div align="center">
 
+<img src="IMAGE" width="64">
+
+<i> "Currently, this creature lacks a proper description. Until then, this temporary string of sentences will fill the void that is this wiki entry." </i>
+
+ |<img width=30/> ❤️25 <img width=30/>|<img width=30/> 🔷10 <img width=30/>|<img width=30/> ⚫1 <sup>(0-1)</sup><img width=30/>|
+ | :---: | :---: | :---: |
+ | ST $\textsf{\color{#76cdec}{18}}$ <sup>(17-19)</sup> | $\textsf{\color{#637dff}{IN}}$ $\textsf{\color{#76cdec}{3}}$ <sup>(3-4)</sup> | $\textsf{\color{#a5bcc5}{QN}}$ 100 | 
+ | $\textsf{\color{#eeff5e}{AG}}$ $\textsf{\color{#76cdec}{9}}$ <sup>(8-10)</sup> | $\textsf{\color{#0bc100}{WI}}$ $\textsf{\color{#76cdec}{3}}$ <sup>(3-4)</sup> | $\textsf{\color{#a5bcc5}{MS}}$ 50 |
+ | $\textsf{\color{#ff7676}{TO}}$ $\textsf{\color{#76cdec}{18}}$ <sup>(17-19)</sup> | $\textsf{\color{#f44bff}{EG}}$ $\textsf{\color{#76cdec}{3}}$ <sup>(3-4)</sup> | $\textsf{\color{#a5bcc5}{MA}}$ -2 <sup>(-3--2)</sup> |
+
+| LEVEL $\textsf{\color{#76cdec}{9}}$ | FACTION $\textsf{\color{#76cdec}{mollusks}}$ |
+| :---: | :---: |
+| $\textsf{\color{#a5bcc5}{ACID RES}}$ 0 | $\textsf{\color{#a5bcc5}{ELEC RES}}$ 0 |
+| $\textsf{\color{#a5bcc5}{COLD RES}}$ 20 | $\textsf{\color{#a5bcc5}{HEAT RES}}$ 20 |
+
+| ABILITIES |
+| :----: |
+| $\textsf{\color{#76cdec}{Carapace}}$ (3) |
+| $\textsf{\color{#76cdec}{Dark Vision}}$ (3) |
+| $\textsf{\color{#76cdec}{Bludgeon}}$ |
+| $\textsf{\color{#76cdec}{Charging Strike}}$ |
+| $\textsf{\color{#76cdec}{Charge}}$ |
+
+| LOCATION |
+| :----: |
+| $\textsf{\color{#76cdec}{Mountains}}$ |
+
+``Rock snail is a mollusk found in the mountains. It boasts a sturdy shell and a dazing strike.``
+
+</div>
+</details>
 
 <details><summary>Legendary Trolls</summary>
 <img src="https://github.com/jjohnsnaill/QudMods/blob/main/Wiki/troll.png" width="64"><img src="https://github.com/jjohnsnaill/QudMods/blob/main/Wiki/elementaltroll.png" width="64">
