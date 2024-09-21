@@ -14,12 +14,17 @@
  | $\textsf{\color{#eeff5e}{AG}}$ $\textsf{\color{#76cdec}{04}}$ <sup>(03-05)</sup>  | $\textsf{\color{#0bc100}{WI}}$ $\textsf{\color{#76cdec}{01}}$ | $\textsf{\color{#a5bcc5}{MS}}$ 100 |
  | $\textsf{\color{#ff7676}{TO}}$ $\textsf{\color{#76cdec}{15}}$ <sup>(14-17)</sup> | $\textsf{\color{#f44bff}{EG}}$ $\textsf{\color{#76cdec}{01}}$ | $\textsf{\color{#a5bcc5}{MA}}$ -4 |
 
-| LEVEL $\textsf{\color{#76cdec}{1}}$ | FACTION $\textsf{\color{#76cdec}{oozes}}$ |
+| LEVEL $\textsf{\color{#76cdec}{8}}$ | FACTION $\textsf{\color{#76cdec}{oozes}}$ |
 | :---: | :---: |
 | $\textsf{\color{#a5bcc5}{ACID RES}}$ 0 | $\textsf{\color{#a5bcc5}{ELEC RES}}$ 0 |
-| $\textsf{\color{#a5bcc5}{CODL RES}}$ 0 | $\textsf{\color{#a5bcc5}{HEAT RES}}$ 40 |
+| $\textsf{\color{#a5bcc5}{COLD RES}}$ 0 | $\textsf{\color{#a5bcc5}{HEAT RES}}$ 40 |
 
-| 
+| SKILLS |
+| :----: |
+| $\textsf{\color{#76cdec}{Axe}}$ |
+| $\textsf{\color{#76cdec}{Hook and Drag}}$ |
+| $\textsf{\color{#76cdec}{Endurance Swimming}}$ |
+| $\textsf{\color{#76cdec}{Submersion}}$ |
 
 </div>
 
