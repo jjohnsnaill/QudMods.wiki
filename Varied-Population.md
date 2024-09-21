@@ -1,3 +1,34 @@
+<!-- USE THIS AS A TEMPLATE
+
+<div align="center">
+
+<img src="IMAGE" width="64">
+
+<i> "Currently, this creature lacks a proper description. Until then, this temporary string of sentences will fill the void that is this wiki entry." </i>
+
+ |<img width=30/> ❤️X <img width=30/>|<img width=30/> 🔷X <img width=30/>|<img width=30/> ⚫X <img width=30/>|
+ | :---: | :---: | :---: |
+ | ST $\textsf{\color{#76cdec}{X}}$ <sup>(X-X)</sup> | $\textsf{\color{#637dff}{IN}}$ $\textsf{\color{#76cdec}{XX}}$ | $\textsf{\color{#a5bcc5}{QN}}$ 100 | 
+ | $\textsf{\color{#eeff5e}{AG}}$ $\textsf{\color{#76cdec}{XX}}$ <sup>(XX-XX)</sup>  | $\textsf{\color{#0bc100}{WI}}$ $\textsf{\color{#76cdec}{XX}}$ | $\textsf{\color{#a5bcc5}{MS}}$ 100 |
+ | $\textsf{\color{#ff7676}{TO}}$ $\textsf{\color{#76cdec}{XX}}$ <sup>(XX-XX)</sup> | $\textsf{\color{#f44bff}{EG}}$ $\textsf{\color{#76cdec}{XX}}$ | $\textsf{\color{#a5bcc5}{MA}}$ -4 |
+
+| LEVEL $\textsf{\color{#76cdec}{X}}$ | FACTION $\textsf{\color{#76cdec}{X}}$ |
+| :---: | :---: |
+| $\textsf{\color{#a5bcc5}{ACID RES}}$ 0 | $\textsf{\color{#a5bcc5}{ELEC RES}}$ 0 |
+| $\textsf{\color{#a5bcc5}{COLD RES}}$ 0 | $\textsf{\color{#a5bcc5}{HEAT RES}}$ 0 |
+
+| SKILLS |
+| :----: |
+| $\textsf{\color{#76cdec}{X}}$ |
+
+| LOCATION |
+| :----: |
+| $\textsf{\color{#76cdec}{X}}$ |
+
+``GENERAL DESCRIPTION``
+
+USE THIS AS A TEMPLATE -->
+
 # Creatures
 
 <details><summary>Hungering Tar</summary>
