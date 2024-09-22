@@ -1,8 +1,8 @@
 <!-- CALCULATIONS
 DV - 6 + AGI MODIFIER
 MA - 4 + WIL MODIFIER
-(x-16)/2 ROUNDED UP   (negative modifier)
-(x-16)/2 ROUNDED DOWN (positive modifier)
+15 OR LOWER (x-16)/2 ROUNDED UP   (negative modifier)
+16 OR HIGHER(x-16)/2 ROUNDED DOWN (positive modifier)
 -->
 
 <!-- USE THIS AS A TEMPLATE
@@ -41,6 +41,41 @@ MA - 4 + WIL MODIFIER
 USE THIS AS A TEMPLATE -->
 
 # Creatures
+
+<details><summary>Airboar</summary>
+<div align="center">
+
+<img src="https://github.com/jjohnsnaill/QudMods/blob/main/Wiki/airboar.png" width="64">
+
+<i> "Currently, this creature lacks a proper description. Until then, this temporary string of sentences will fill the void that is this wiki entry." </i>
+
+ |<img width=30/> ❤️42 <img width=30/>|<img width=30/> 🔷4 <img width=30/>|<img width=30/> ⚫6 <sup>(6-7)</sup><img width=30/>|
+ | :---: | :---: | :---: |
+ |                             ST $\textsf{\color{#76cdec}{19}}$ <sup>(18-21)</sup> | $\textsf{\color{#637dff}{IN}}$ $\textsf{\color{#76cdec}{11}}$ <sup>(9-13)</sup> | $\textsf{\color{#a5bcc5}{QN}}$ 100 | 
+ | $\textsf{\color{#eeff5e}{AG}}$ $\textsf{\color{#76cdec}{18}}$ <sup>(17-19)</sup> | $\textsf{\color{#0bc100}{WI}}$ $\textsf{\color{#76cdec}{11}}$ <sup>(9-13)</sup> | $\textsf{\color{#a5bcc5}{MS}}$ 100 |
+ | $\textsf{\color{#ff7676}{TO}}$ $\textsf{\color{#76cdec}{19}}$ <sup>(18-21)</sup> | $\textsf{\color{#f44bff}{EG}}$ $\textsf{\color{#76cdec}{11}}$ <sup>(9-13)</sup> | $\textsf{\color{#a5bcc5}{MA}}$ 1 <sup>(0-2)</sup> |
+
+| LEVEL $\textsf{\color{#76cdec}{16}}$ | FACTION $\textsf{\color{#76cdec}{swine}}$ |
+| :---: | :---: |
+| $\textsf{\color{#a5bcc5}{ACID RES}}$ 0 | $\textsf{\color{#a5bcc5}{ELEC RES}}$ 0 |
+| $\textsf{\color{#a5bcc5}{COLD RES}}$ 0 | $\textsf{\color{#a5bcc5}{HEAT RES}}$ 0 |
+
+| ABILITIES |
+| :----: |
+| $\textsf{\color{#0bc100}{Wings}}$ (6) |
+| $\textsf{\color{#0bc100}{Dark Vision}}$ (6) |
+| $\textsf{\color{#76cdec}{Lunge}}$ |
+| $\textsf{\color{#76cdec}{Swipe}}$ |
+| $\textsf{\color{#76cdec}{Dueling Stance}}$ |
+
+| LOCATION |
+| :----: |
+| $\textsf{\color{#76cdec}{Jungle}}$ |
+
+``Airboar is a swine that is found in jungles. Due to their wings, they get along with winged mammals. They may also appear when traversing the sky.``
+
+</div>
+</details>
 
 <details><summary>Banana Slug</summary>
 <div align="center">
@@ -127,8 +162,8 @@ USE THIS AS A TEMPLATE -->
 
 | ABILITIES |
 | :----: |
-| $\textsf{\color{#0bc100}{Dark Vision}}$ (6) |
 | $\textsf{\color{#0bc100}{Thick Fur}}$ |
+| $\textsf{\color{#0bc100}{Dark Vision}}$ (6) |
 | $\textsf{\color{#76cdec}{Bludgeon}}$ |
 | $\textsf{\color{#76cdec}{Slam}}$ |
 | $\textsf{\color{#76cdec}{Juicer}}$ |
@@ -139,7 +174,7 @@ USE THIS AS A TEMPLATE -->
 | $\textsf{\color{#76cdec}{Jungle}}$ |
 | $\textsf{\color{#76cdec}{Deep Jungle}}$ |
 
-``Gastrohog is a swine found in jungles and deep jungles. It always has one random metabolizing effect that lasts indefinitely. They always have one luminous hoarshroom in their inventory, and may use it in combat.``
+``Gastrohog is a swine found in jungles and deep jungles. They always have one random metabolizing effect that lasts indefinitely. They carry one luminous hoarshroom in their inventory, and may use it in combat.``
 
 </div>
 </details>
@@ -173,7 +208,7 @@ USE THIS AS A TEMPLATE -->
 | $\textsf{\color{#76cdec}{Asphalt Mines}}$ |
 | $\textsf{\color{#76cdec}{Tarry Biome}}$ |
 
-``Hungering Tar is an ooze found in tarry biomes and the Asphalt Mines. It submerges in asphalt pools, waiting to hook in its victims. It spreads asphalt wherever it moves and whenever it is defeated. It has a high resistance to heat attacks.``
+``Hungering Tar is an ooze found in tarry biomes and the Asphalt Mines. They submerge in asphalt pools, waiting to hook in its victims. They spread asphalt wherever they moves and whenever they are defeated. They has a high resistance to heat.``
 
 </div>
 </details>
@@ -208,7 +243,7 @@ USE THIS AS A TEMPLATE -->
 | :----: |
 | $\textsf{\color{#76cdec}{Mountains}}$ |
 
-``Rock snail is a mollusk found in the mountains. It boasts a sturdy shell and a dazing strike. Despite its speed, it can charge into the player quickly if in reach.``
+``Rock snail is a mollusk found in the mountains. They boast a sturdy shell and a dazing strike. Despite its speed, They can charge into the player quickly if in reach.``
 
 </div>
 </details>
@@ -240,7 +275,7 @@ USE THIS AS A TEMPLATE -->
 | :----: |
 | $\textsf{\color{#76cdec}{Mountains}}$ |
 
-``Spicer Cannibal is a humanoid found in the mountains. It spawns with one permanent metabolizing effect. As a connoisseur, it has a low chance to drop a random cook book upon defeat.``
+``Spicer Cannibal is a humanoid found in the mountains. They spawn with one permanent metabolizing effect. As a connoisseur, they have a low chance to drop a random cook book upon defeat.``
 
 </div>
 </details>
@@ -276,7 +311,7 @@ USE THIS AS A TEMPLATE -->
 | :----: |
 | $\textsf{\color{#76cdec}{Asphalt Mines}}$ |
 
-``Volcanic Snail is a mollusk located in the magma layer of the Asphalt Mines. Much like its rock relative, it charges quickly and recklessly into the player, dazing them with much more efficiency. Its snail flail deals a large amount of heat damage, along with its flaming ray. It has a very high heat resistance.``
+``Volcanic Snail is a mollusk located in the magma layer of the Asphalt Mines. Much like its rock relative, they charge quickly and recklessly into the player, dazing them with much more efficiency. Their snail flail deals a notable amount of heat damage, along with their flaming ray. They have a very high heat resistance.``
 
 </div>
 </details>
