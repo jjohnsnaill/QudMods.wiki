@@ -16,7 +16,7 @@ MA - 4 + WIL MODIFIER
 
  |<img width=30/> ❤️X <img width=30/>|<img width=30/> 🔷X <img width=30/>|<img width=30/> ⚫X <sup>(XX-XX)</sup><img width=30/>|
  | :---: | :---: | :---: |
- | ST $\textsf{\color{#76cdec}{XX}}$ <sup>(XX-XX)</sup> | $\textsf{\color{#637dff}{IN}}$ $\textsf{\color{#76cdec}{XX}}$ <sup>(XX-XX)</sup> | $\textsf{\color{#a5bcc5}{QN}}$ 100 | 
+ |                             ST $\textsf{\color{#76cdec}{XX}}$ <sup>(XX-XX)</sup> | $\textsf{\color{#637dff}{IN}}$ $\textsf{\color{#76cdec}{XX}}$ <sup>(XX-XX)</sup> | $\textsf{\color{#a5bcc5}{QN}}$ 100 | 
  | $\textsf{\color{#eeff5e}{AG}}$ $\textsf{\color{#76cdec}{XX}}$ <sup>(XX-XX)</sup> | $\textsf{\color{#0bc100}{WI}}$ $\textsf{\color{#76cdec}{XX}}$ <sup>(XX-XX)</sup> | $\textsf{\color{#a5bcc5}{MS}}$ 100 |
  | $\textsf{\color{#ff7676}{TO}}$ $\textsf{\color{#76cdec}{XX}}$ <sup>(XX-XX)</sup> | $\textsf{\color{#f44bff}{EG}}$ $\textsf{\color{#76cdec}{XX}}$ <sup>(XX-XX)</sup> | $\textsf{\color{#a5bcc5}{MA}}$ X <sup>(XX-XX)</sup> |
 
@@ -51,7 +51,7 @@ USE THIS AS A TEMPLATE -->
 
  |<img width=30/> ❤️28 <img width=30/>|<img width=30/> 🔷4 <img width=30/>|<img width=30/> ⚫12 <sup>(11-13)</sup><img width=30/>|
  | :---: | :---: | :---: |
- | ST $\textsf{\color{#76cdec}{20}}$ <sup>(18-22)</sup> | $\textsf{\color{#637dff}{IN}}$ $\textsf{\color{#76cdec}{20}}$ <sup>(18-22)</sup> | $\textsf{\color{#a5bcc5}{QN}}$ 100 | 
+ |                             ST $\textsf{\color{#76cdec}{20}}$ <sup>(18-22)</sup> | $\textsf{\color{#637dff}{IN}}$ $\textsf{\color{#76cdec}{20}}$ <sup>(18-22)</sup> | $\textsf{\color{#a5bcc5}{QN}}$ 100 | 
  | $\textsf{\color{#eeff5e}{AG}}$ $\textsf{\color{#76cdec}{17}}$ <sup>(16-19)</sup> | $\textsf{\color{#0bc100}{WI}}$ $\textsf{\color{#76cdec}{15}}$ <sup>(14-17)</sup> | $\textsf{\color{#a5bcc5}{MS}}$ 100 |
  | $\textsf{\color{#ff7676}{TO}}$ $\textsf{\color{#76cdec}{19}}$ <sup>(18-21)</sup> | $\textsf{\color{#f44bff}{EG}}$ $\textsf{\color{#76cdec}{15}}$ <sup>(14-17)</sup> | $\textsf{\color{#a5bcc5}{MA}}$ 3 <sup>(3-4)</sup> |
 
@@ -62,8 +62,8 @@ USE THIS AS A TEMPLATE -->
 
 | ABILITIES |
 | :----: |
-| $\textsf{\color{#76cdec}{Psychometry}}$ (8) |
-| $\textsf{\color{#76cdec}{Dark Vision}}$ (3) |
+| $\textsf{\color{#0bc100}{Psychometry}}$ (8) |
+| $\textsf{\color{#0bc100}{Dark Vision}}$ (3) |
 | $\textsf{\color{#76cdec}{Dodge}}$ |
 | $\textsf{\color{#76cdec}{Tumble}}$ |
 | $\textsf{\color{#76cdec}{Juke}}$ |
@@ -86,7 +86,7 @@ USE THIS AS A TEMPLATE -->
 
  |<img width=30/> ❤️20 <img width=30/>|<img width=30/> 🔷5 <img width=30/>|<img width=30/> ⚫4 <sup>(4-5)</sup> <img width=30/>|
  | :---: | :---: | :---: |
- | ST $\textsf{\color{#76cdec}{24}}$ <sup>(22-27)</sup> | $\textsf{\color{#637dff}{IN}}$ $\textsf{\color{#76cdec}{12}}$ <sup>(11-14)</sup> | $\textsf{\color{#a5bcc5}{QN}}$ 100 | 
+ |                             ST $\textsf{\color{#76cdec}{24}}$ <sup>(22-27)</sup> | $\textsf{\color{#637dff}{IN}}$ $\textsf{\color{#76cdec}{12}}$ <sup>(11-14)</sup> | $\textsf{\color{#a5bcc5}{QN}}$ 100 | 
  | $\textsf{\color{#eeff5e}{AG}}$ $\textsf{\color{#76cdec}{13}}$ <sup>(12-14)</sup>  | $\textsf{\color{#0bc100}{WI}}$ $\textsf{\color{#76cdec}{24}}$ <sup>(22-27)</sup> | $\textsf{\color{#a5bcc5}{MS}}$ 100 |
  | $\textsf{\color{#ff7676}{TO}}$ $\textsf{\color{#76cdec}{24}}$ <sup>(22-27)</sup> | $\textsf{\color{#f44bff}{EG}}$ $\textsf{\color{#76cdec}{7}}$ <sup>(6-8)</sup> | $\textsf{\color{#a5bcc5}{MA}}$ 8 <sup>(7-9)</sup> |
 
@@ -97,7 +97,7 @@ USE THIS AS A TEMPLATE -->
 
 | ABILITIES |
 | :----: |
-| $\textsf{\color{#76cdec}{Dark Vision}}$ (12) |
+| $\textsf{\color{#0bc100}{Dark Vision}}$ (12) |
 
 | LOCATION |
 | :----: |
@@ -116,7 +116,7 @@ USE THIS AS A TEMPLATE -->
 
  |<img width=30/> ❤️70 <img width=30/>|<img width=30/> 🔷6 <img width=30/>|<img width=30/> ⚫6 <sup>(6-7)</sup> <img width=30/>|
  | :---: | :---: | :---: |
- | ST $\textsf{\color{#76cdec}{21}}$ <sup>(19-23)</sup> | $\textsf{\color{#637dff}{IN}}$ $\textsf{\color{#76cdec}{11}}$ <sup>(9-13)</sup> | $\textsf{\color{#a5bcc5}{QN}}$ 100 | 
+ |                             ST $\textsf{\color{#76cdec}{21}}$ <sup>(19-23)</sup> | $\textsf{\color{#637dff}{IN}}$ $\textsf{\color{#76cdec}{11}}$ <sup>(9-13)</sup> | $\textsf{\color{#a5bcc5}{QN}}$ 100 | 
  | $\textsf{\color{#eeff5e}{AG}}$ $\textsf{\color{#76cdec}{18}}$ <sup>(17-19)</sup>  | $\textsf{\color{#0bc100}{WI}}$ $\textsf{\color{#76cdec}{11}}$ <sup>(9-13)</sup> | $\textsf{\color{#a5bcc5}{MS}}$ 100 |
  | $\textsf{\color{#ff7676}{TO}}$ $\textsf{\color{#76cdec}{21}}$ <sup>(19-23)</sup> | $\textsf{\color{#f44bff}{EG}}$ $\textsf{\color{#76cdec}{11}}$ <sup>(9-13)</sup> | $\textsf{\color{#a5bcc5}{MA}}$ 1 <sup>(0-2)</sup> |
 
@@ -127,8 +127,8 @@ USE THIS AS A TEMPLATE -->
 
 | ABILITIES |
 | :----: |
-| $\textsf{\color{#76cdec}{Dark Vision}}$ (6) |
-| $\textsf{\color{#76cdec}{Thick Fur}}$ |
+| $\textsf{\color{#0bc100}{Dark Vision}}$ (6) |
+| $\textsf{\color{#0bc100}{Thick Fur}}$ |
 | $\textsf{\color{#76cdec}{Bludgeon}}$ |
 | $\textsf{\color{#76cdec}{Slam}}$ |
 | $\textsf{\color{#76cdec}{Juicer}}$ |
@@ -153,7 +153,7 @@ USE THIS AS A TEMPLATE -->
 
  |<img width=30/>❤️30<img width=30/>|<img width=30/>🔷3<img width=30/>|<img width=30/>⚫0 <sup>(-1-0)</sup><img width=30/>|
  | :---: | :---: | :---: |
- | ST $\textsf{\color{#76cdec}{26}}$ <sup>(22-30)</sup> | $\textsf{\color{#637dff}{IN}}$ $\textsf{\color{#76cdec}{01}}$ | $\textsf{\color{#a5bcc5}{QN}}$ 100 | 
+ |                             ST $\textsf{\color{#76cdec}{26}}$ <sup>(22-30)</sup> | $\textsf{\color{#637dff}{IN}}$ $\textsf{\color{#76cdec}{01}}$ | $\textsf{\color{#a5bcc5}{QN}}$ 100 | 
  | $\textsf{\color{#eeff5e}{AG}}$ $\textsf{\color{#76cdec}{04}}$ <sup>(03-05)</sup>  | $\textsf{\color{#0bc100}{WI}}$ $\textsf{\color{#76cdec}{01}}$ | $\textsf{\color{#a5bcc5}{MS}}$ 100 |
  | $\textsf{\color{#ff7676}{TO}}$ $\textsf{\color{#76cdec}{15}}$ <sup>(14-17)</sup> | $\textsf{\color{#f44bff}{EG}}$ $\textsf{\color{#76cdec}{01}}$ | $\textsf{\color{#a5bcc5}{MA}}$ -4 |
 
@@ -173,7 +173,7 @@ USE THIS AS A TEMPLATE -->
 | $\textsf{\color{#76cdec}{Asphalt Mines}}$ |
 | $\textsf{\color{#76cdec}{Tarry Biome}}$ |
 
-``Hungering Tar is an ooze found in tarry biomes and the Asphalt Mine. It submerges in asphalt pools, waiting to hook in its victims. It spreads asphalt wherever it moves and whenever it is defeated. It has a high resistance to heat attacks.``
+``Hungering Tar is an ooze found in tarry biomes and the Asphalt Mines. It submerges in asphalt pools, waiting to hook in its victims. It spreads asphalt wherever it moves and whenever it is defeated. It has a high resistance to heat attacks.``
 
 </div>
 </details>
@@ -187,7 +187,7 @@ USE THIS AS A TEMPLATE -->
 
  |<img width=30/> ❤️25 <img width=30/>|<img width=30/> 🔷10 <img width=30/>|<img width=30/> ⚫1 <sup>(0-1)</sup><img width=30/>|
  | :---: | :---: | :---: |
- | ST $\textsf{\color{#76cdec}{18}}$ <sup>(17-19)</sup> | $\textsf{\color{#637dff}{IN}}$ $\textsf{\color{#76cdec}{3}}$ <sup>(3-4)</sup> | $\textsf{\color{#a5bcc5}{QN}}$ 100 | 
+ |                             ST $\textsf{\color{#76cdec}{18}}$ <sup>(17-19)</sup> | $\textsf{\color{#637dff}{IN}}$ $\textsf{\color{#76cdec}{3}}$ <sup>(3-4)</sup> | $\textsf{\color{#a5bcc5}{QN}}$ 100 | 
  | $\textsf{\color{#eeff5e}{AG}}$ $\textsf{\color{#76cdec}{9}}$ <sup>(8-10)</sup> | $\textsf{\color{#0bc100}{WI}}$ $\textsf{\color{#76cdec}{3}}$ <sup>(3-4)</sup> | $\textsf{\color{#a5bcc5}{MS}}$ 50 |
  | $\textsf{\color{#ff7676}{TO}}$ $\textsf{\color{#76cdec}{18}}$ <sup>(17-19)</sup> | $\textsf{\color{#f44bff}{EG}}$ $\textsf{\color{#76cdec}{3}}$ <sup>(3-4)</sup> | $\textsf{\color{#a5bcc5}{MA}}$ -2 <sup>(-3--2)</sup> |
 
@@ -198,8 +198,8 @@ USE THIS AS A TEMPLATE -->
 
 | ABILITIES |
 | :----: |
-| $\textsf{\color{#76cdec}{Carapace}}$ (3) |
-| $\textsf{\color{#76cdec}{Dark Vision}}$ (3) |
+| $\textsf{\color{#0bc100}{Carapace}}$ (3) |
+| $\textsf{\color{#0bc100}{Dark Vision}}$ (3) |
 | $\textsf{\color{#76cdec}{Bludgeon}}$ |
 | $\textsf{\color{#76cdec}{Charging Strike}}$ |
 | $\textsf{\color{#76cdec}{Charge}}$ |
@@ -209,6 +209,74 @@ USE THIS AS A TEMPLATE -->
 | $\textsf{\color{#76cdec}{Mountains}}$ |
 
 ``Rock snail is a mollusk found in the mountains. It boasts a sturdy shell and a dazing strike. Despite its speed, it can charge into the player quickly if in reach.``
+
+</div>
+</details>
+
+<details><summary>Spicer Cannibal</summary>
+<div align="center">
+
+<img src="https://github.com/jjohnsnaill/QudMods/blob/main/Wiki/cannibalspicer.png" width="64">
+
+<i> "Sunshame has left their skin pulpy and spider-white, and their capillaries are shot with blood two shades too dark." </i>
+
+ |<img width=30/> ❤️35 <img width=30/>|<img width=30/> 🔷2 <img width=30/>|<img width=30/> ⚫6 <sup>(6-7)</sup><img width=30/>|
+ | :---: | :---: | :---: |
+ |                             ST $\textsf{\color{#76cdec}{18}}$ <sup>(17-19)</sup> | $\textsf{\color{#637dff}{IN}}$ $\textsf{\color{#76cdec}{18}}$ <sup>(17-19)</sup> | $\textsf{\color{#a5bcc5}{QN}}$ 100 | 
+ | $\textsf{\color{#eeff5e}{AG}}$ $\textsf{\color{#76cdec}{18}}$ <sup>(17-19)</sup> | $\textsf{\color{#0bc100}{WI}}$ $\textsf{\color{#76cdec}{18}}$ <sup>(17-19)</sup> | $\textsf{\color{#a5bcc5}{MS}}$ 100 |
+ | $\textsf{\color{#ff7676}{TO}}$ $\textsf{\color{#76cdec}{18}}$ <sup>(17-19)</sup> | $\textsf{\color{#f44bff}{EG}}$ $\textsf{\color{#76cdec}{18}}$ <sup>(17-19)</sup> | $\textsf{\color{#a5bcc5}{MA}}$ 4 <sup>(4-5)</sup> |
+
+| LEVEL $\textsf{\color{#76cdec}{13}}$ | FACTION $\textsf{\color{#76cdec}{cannibals}}$ |
+| :---: | :---: |
+| $\textsf{\color{#a5bcc5}{ACID RES}}$ 0 | $\textsf{\color{#a5bcc5}{ELEC RES}}$ 0 |
+| $\textsf{\color{#a5bcc5}{COLD RES}}$ 0 | $\textsf{\color{#a5bcc5}{HEAT RES}}$ 0 |
+
+| ABILITIES |
+| :----: |
+| $\textsf{\color{#76cdec}{Butchery}}$ |
+| $\textsf{\color{#76cdec}{Spicer}}$ |
+
+| LOCATION |
+| :----: |
+| $\textsf{\color{#76cdec}{Mountains}}$ |
+
+``Spicer Cannibal is a humanoid found in the mountains. It spawns with one permanent metabolizing effect. As a connoisseur, it has a low chance to drop a random cook book upon defeat.``
+
+</div>
+</details>
+
+<details><summary>Volcanic Snail</summary>
+<div align="center">
+
+<img src="https://github.com/jjohnsnaill/QudMods/blob/main/Wiki/volcanicsnail.png" width="64">
+
+<i> "Currently, this creature lacks a proper description. Until then, this temporary string of sentences will fill the void that is this wiki entry." </i>
+
+ |<img width=30/> ❤️200 <img width=30/>|<img width=30/> 🔷18 <img width=30/>|<img width=30/> ⚫3 <sup>(2-5)</sup><img width=30/>|
+ | :---: | :---: | :---: |
+ |                             ST $\textsf{\color{#76cdec}{28}}$ <sup>(23-34)</sup> | $\textsf{\color{#637dff}{IN}}$ $\textsf{\color{#76cdec}{10}}$ <sup>(7-13)</sup> | $\textsf{\color{#a5bcc5}{QN}}$ 100 | 
+ | $\textsf{\color{#eeff5e}{AG}}$ $\textsf{\color{#76cdec}{15}}$ <sup>(12-19)</sup> | $\textsf{\color{#0bc100}{WI}}$ $\textsf{\color{#76cdec}{10}}$ <sup>(7-13)</sup> | $\textsf{\color{#a5bcc5}{MS}}$ 100 |
+ | $\textsf{\color{#ff7676}{TO}}$ $\textsf{\color{#76cdec}{25}}$ <sup>(22-29)</sup> | $\textsf{\color{#f44bff}{EG}}$ $\textsf{\color{#76cdec}{10}}$ <sup>(7-13)</sup> | $\textsf{\color{#a5bcc5}{MA}}$ 1 <sup>(-1-2)</sup> |
+
+| LEVEL $\textsf{\color{#76cdec}{31}}$ | FACTION $\textsf{\color{#76cdec}{mollusks}}$ |
+| :---: | :---: |
+| $\textsf{\color{#a5bcc5}{ACID RES}}$ 0 | $\textsf{\color{#a5bcc5}{ELEC RES}}$ 0 |
+| $\textsf{\color{#a5bcc5}{COLD RES}}$ 55 | $\textsf{\color{#a5bcc5}{HEAT RES}}$ 255 |
+
+| ABILITIES |
+| :----: |
+| $\textsf{\color{#0bc100}{Carapace}}$ (10) |
+| $\textsf{\color{#0bc100}{Flaming Ray}}$ (10) |
+| $\textsf{\color{#0bc100}{Dark Vision}}$ (3) |
+| $\textsf{\color{#76cdec}{Bludgeon}}$ |
+| $\textsf{\color{#76cdec}{Charging Strike}}$ |
+| $\textsf{\color{#76cdec}{Charge}}$ |
+
+| LOCATION |
+| :----: |
+| $\textsf{\color{#76cdec}{Asphalt Mines}}$ |
+
+``Volcanic Snail is a mollusk located in the magma layer of the Asphalt Mines. Much like its rock relative, it charges quickly and recklessly into the player, dazing them with much more efficiency. Its snail flail deals a large amount of heat damage, along with its flaming ray. It has a very high heat resistance.``
 
 </div>
 </details>
