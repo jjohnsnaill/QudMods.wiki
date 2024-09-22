@@ -90,7 +90,7 @@ USE THIS AS A TEMPLATE -->
  | $\textsf{\color{#eeff5e}{AG}}$ $\textsf{\color{#76cdec}{13}}$ <sup>(12-14)</sup>  | $\textsf{\color{#0bc100}{WI}}$ $\textsf{\color{#76cdec}{24}}$ <sup>(22-27)</sup> | $\textsf{\color{#a5bcc5}{MS}}$ 100 |
  | $\textsf{\color{#ff7676}{TO}}$ $\textsf{\color{#76cdec}{24}}$ <sup>(22-27)</sup> | $\textsf{\color{#f44bff}{EG}}$ $\textsf{\color{#76cdec}{7}}$ <sup>(6-8)</sup> | $\textsf{\color{#a5bcc5}{MA}}$ 8 <sup>(7-9)</sup> |
 
-| LEVEL $\textsf{\color{#76cdec}{9}}$ | FACTION $\textsf{\color{#76cdec}{robot}}$ |
+| LEVEL $\textsf{\color{#76cdec}{9}}$ | FACTION $\textsf{\color{#76cdec}{robots}}$ |
 | :---: | :---: |
 | $\textsf{\color{#a5bcc5}{ACID RES}}$ 0 | $\textsf{\color{#a5bcc5}{ELEC RES}}$ -50 |
 | $\textsf{\color{#a5bcc5}{COLD RES}}$ 25 | $\textsf{\color{#a5bcc5}{HEAT RES}}$ 25 |
