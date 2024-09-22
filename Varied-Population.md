@@ -173,7 +173,7 @@ USE THIS AS A TEMPLATE -->
 | $\textsf{\color{#76cdec}{Asphalt Mines}}$ |
 | $\textsf{\color{#76cdec}{Tarry Biome}}$ |
 
-``Hungering Tar is an ooze found in tarry biomes and the Asphalt Mines. It submerges in asphalt pools, waiting to hook in its victims into a slow defeat. It spreads asphalt wherever it moves and whenever it is defeated. It has resistance to heat attacks.``
+``Hungering Tar is an ooze found in tarry biomes and the Asphalt Mine. It submerges in asphalt pools, waiting to hook in its victims. It spreads asphalt wherever it moves and whenever it is defeated. It has a high resistance to heat attacks.``
 
 </div>
 </details>
@@ -208,7 +208,7 @@ USE THIS AS A TEMPLATE -->
 | :----: |
 | $\textsf{\color{#76cdec}{Mountains}}$ |
 
-``Rock snail is a mollusk found in the mountains. It boasts a sturdy shell and a dazing strike. Despite its speed, it can charge into the player if in reach.``
+``Rock snail is a mollusk found in the mountains. It boasts a sturdy shell and a dazing strike. Despite its speed, it can charge into the player quickly if in reach.``
 
 </div>
 </details>
