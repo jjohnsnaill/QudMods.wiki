@@ -72,7 +72,7 @@ USE THIS AS A TEMPLATE -->
 | :----: |
 | $\textsf{\color{#76cdec}{Banana Grove}}$ |
 
-``Banana slug is a worm found in banana groves. Due to their high DV and agility-based skills, they can be difficult to kill, especially early on. Practice caution if farming in banana groves early. Unlike other mollusks, they get along with the local fauna, namely trees, insects and farmers.``
+``Banana slug is a mollusk found in banana groves. Due to their high DV and agility-based skills, they can be difficult to kill, especially early on. Practice caution if farming in banana groves early. Unlike other mollusks, they get along with the local fauna, namely trees, insects and farmers.``
 
 </div>
 </details>
