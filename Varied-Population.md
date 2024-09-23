@@ -374,14 +374,19 @@ Legendary trolls can be encountered 11+ strata deep at a 4% chance per zone, or 
 </details></table></ul></div>
 
 # Sky Encounters
+
 <div align="center">
 <img src="https://wiki.cavesofqud.com/images/d/d5/Glowcrow.png" width="64"><img src="https://wiki.cavesofqud.com/images/2/27/Glowmoth.png" width="64">
+
 Flying creatures can now be found in the sky. You can reach the sky from random villages, the Tomb of the Eaters, or Chavvah.
 <br>There may even be secrets above certain places...
-</details></div>
+
+</div>
 
 # Populations
+
 <details><summary>Asphalt Mines</summary>
+<div align="center">
 <table>
 <tr>
 <td>
@@ -431,13 +436,12 @@ Uncommon
 <td>1</td>
 </tr>
 </table>
-
 <ul><table>
 <tr>
 <td>
 <img src="https://wiki.cavesofqud.com/images/e/eb/Drillbot.png" width="32"> drillbot
 </td>
-<td>40</td>
+<td>40%</td>
 <td>1-3</td>
 </tr>
 
@@ -445,7 +449,7 @@ Uncommon
 <td>
 <img src="https://wiki.cavesofqud.com/images/d/d0/Quillipede.png" width="32"> quillipede
 </td>
-<td>20</td>
+<td>20%</td>
 <td>1-3</td>
 </tr>
 
@@ -453,7 +457,7 @@ Uncommon
 <td>
 <img src="https://wiki.cavesofqud.com/images/6/6a/Humor.png" width="32"> humor
 </td>
-<td>20</td>
+<td>20%</td>
 <td>1</td>
 </tr>
 
@@ -461,7 +465,7 @@ Uncommon
 <td>
 Cragmensch
 </td>
-<td>10</td>
+<td>10%</td>
 <td>1</td>
 </tr>
 </table>
@@ -500,7 +504,9 @@ Cragmensch
 </tr>
 </table></ul></ul>
 </details>
+</div>
 <details><summary>Deep Asphalt Mines</summary>
+<div align="center">
 <table>
 <tr>
 <td>
@@ -552,4 +558,4 @@ Ants
 <td>2-4<br>1</td>
 </tr>
 </table></ul>
-</details>
+</details></div>
