@@ -213,6 +213,37 @@ USE THIS AS A TEMPLATE -->
 </div>
 </details>
 
+<details><summary>Nacash Tree</summary>
+<div align="center">
+
+<img src="IMAGE" width="64">
+
+<i> "Moss-slick shoots coil at the crown of a slouching trunk like the she-medusa. Air musses them into more disarray." </i>
+
+ |<img width=30/> ❤️160 <img width=30/>|<img width=30/> 🔷10 <img width=30/>|<img width=30/> ⚫5 <sup>(5-6)</sup><img width=30/>|
+ | :---: | :---: | :---: |
+ |                             ST $\textsf{\color{#76cdec}{34}}$ <sup>(33-35)</sup> | $\textsf{\color{#637dff}{IN}}$ $\textsf{\color{#76cdec}{9}}$ <sup>(8-11)</sup> | $\textsf{\color{#a5bcc5}{QN}}$ 100 | 
+ | $\textsf{\color{#eeff5e}{AG}}$ $\textsf{\color{#76cdec}{16}}$ <sup>(15-17)</sup> | $\textsf{\color{#0bc100}{WI}}$ $\textsf{\color{#76cdec}{24}}$ <sup>(23-25)</sup> | $\textsf{\color{#a5bcc5}{MS}}$ 100 |
+ | $\textsf{\color{#ff7676}{TO}}$ $\textsf{\color{#76cdec}{36}}$ <sup>(35-37)</sup> | $\textsf{\color{#f44bff}{EG}}$ $\textsf{\color{#76cdec}{9}}$ <sup>(8-11)</sup> | $\textsf{\color{#a5bcc5}{MA}}$ 7 <sup>(7-8)</sup> |
+
+| LEVEL $\textsf{\color{#76cdec}{32}}$ | FACTION $\textsf{\color{#76cdec}{trees}}$ |
+| :---: | :---: |
+| $\textsf{\color{#a5bcc5}{ACID RES}}$ 15 | $\textsf{\color{#a5bcc5}{ELEC RES}}$ 15 |
+| $\textsf{\color{#a5bcc5}{COLD RES}}$ 15 | $\textsf{\color{#a5bcc5}{HEAT RES}}$ 15 |
+
+| ABILITIES |
+| :----: |
+| $\textsf{\color{#76cdec}{Slam}}$ |
+
+| LOCATION |
+| :----: |
+| $\textsf{\color{#76cdec}{Deep Jungle}}$ |
+
+``Nacash Tree is an assassin found in deep jungles. Much like the irritable palm, they smack the player and anything they don't like with tremendous force, however unlike the palms, they blend in with other trees, making it difficult to spot them. Once the player gets conked, they will chase the player.``
+
+</div>
+</details>
+
 <details><summary>Rock Snail</summary>
 <div align="center">
 
@@ -316,34 +347,38 @@ USE THIS AS A TEMPLATE -->
 </div>
 </details>
 
-<details><summary>Legendary Trolls</summary>
+# Legendary Trolls
+
+<div align="center">
 <img src="https://github.com/jjohnsnaill/QudMods/blob/main/Wiki/troll.png" width="64"><img src="https://github.com/jjohnsnaill/QudMods/blob/main/Wiki/elementaltroll.png" width="64">
 
 <i>A hoary humanoid slumps beneath the weight of their broad and cragged back. Fibers of unkempt hair enswathe the great pale shoulder-rocks, and rumpled lids lay half-shut over the discs of their sluggish eyes.</i>
 
-Legendary trolls are encountered 11+ strata deep at a 4% chance per zone, or in their lairs in the mountains.
-<br>Their level scales with zone tier, and have various abilities based on their title. Some titles change their appearance.
-<ul><details><summary>Titles</summary>
+Legendary trolls can be encountered 11+ strata deep at a 4% chance per zone, or in their lairs in the mountains. Their levels scale with the zone tier.
+<br>Legendary trolls have various abilities based on their unique titles. Certain titles may also change their appearance.
+
+<ul><details><summary>List of Titles</summary>
+
 <table>
-<tr><td>Who Duets with Flame</td><td>Flaming Ray, Pyrokinesis and/or Fire Breath
+<tr><td>$\textsf{\color{#ff7676}{Who Duets with Flame}}$</td><td>Flaming Ray, Pyrokinesis and/or Fire Breath
 <br>OR
 <br>Flamethrower</td></tr>
-<tr><td>Who Leads the Way of Frost</td><td>Freezing Ray, Cryokinesis and/or Ice Breath</td></tr>
-<tr><td>Who Approaches Storms</td><td>Electrical Generation 10, Electromagentic Pulse 10</td></tr>
-<tr><td>Who Splits the Earth</td><td>Two-handed or gigantic cudgel, various cudgel skills</td></tr>
-<tr><td>Who Yearns for Knowledge</td><td>Various artifacts</td></tr>
+<tr><td>$\textsf{\color{#76cdec}{Who Leads the Way of Frost}}$</td><td>Freezing Ray, Cryokinesis and/or Ice Breath</td></tr>
+<tr><td>$\textsf{\color{#eeff5e}{Who Approaches Storms}}$</td><td>Electrical Generation 10, Electromagentic Pulse 10</td></tr>
+<tr><td>$\textsf{\color{#0bc100}{Who Splits the Earth}}$</td><td>Two-handed or gigantic cudgel, various cudgel skills</td></tr>
+<tr><td>$\textsf{\color{#637dff}{Who Yearns for Knowledge}}$</td><td>Various artifacts</td></tr>
 <tr><td>Who Follows the Windy Path</td><td>Tactics, Longstrider, Charge, Acrobatics, Spry
 <br>Wings 10 and Jump; or Heightened Quickness 10 and Adrenal Control 10</td></tr>
-<tr><td>Who Mastered the Art</td><td>Two-handed or gigantic long blade, various long blade skills</td></tr>
-</table>
-</details></ul>
-</details>
-<details><summary>Sky Encounters</summary>
-<img src="https://wiki.cavesofqud.com/images/d/d5/Glowcrow.png" width="64"><img src="https://wiki.cavesofqud.com/images/2/27/Glowmoth.png" width="64">
+<tr><td>$\textsf{\color{#f44bff}{Who Mastered the Art}}$</td><td>Two-handed or gigantic long blade, various long blade skills</td></tr>
 
-Various flying creatures can now be found in the sky, should you have access to it via random villages, the Tomb of the Eaters, or Chavvah.
+</details></table></ul></div>
+
+# Sky Encounters
+<div align="center">
+<img src="https://wiki.cavesofqud.com/images/d/d5/Glowcrow.png" width="64"><img src="https://wiki.cavesofqud.com/images/2/27/Glowmoth.png" width="64">
+Flying creatures can now be found in the sky. You can reach the sky from random villages, the Tomb of the Eaters, or Chavvah.
 <br>There may even be secrets above certain places...
-</details>
+</details></div>
 
 # Populations
 <details><summary>Asphalt Mines</summary>
