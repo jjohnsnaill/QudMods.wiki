@@ -10,7 +10,7 @@ MA - 4 + WIL MODIFIER
 <details><summary>X</summary>
 <div align="center">
 
-<img src="IMAGE" width="64">
+<img src="https://github.com/jjohnsnaill/QudMods/blob/main/Wiki/X.png" width="64">
 
 <i> "Currently, this creature lacks a proper description. Until then, this temporary string of sentences will fill the void that is this wiki entry." </i>
 
@@ -216,7 +216,7 @@ USE THIS AS A TEMPLATE -->
 <details><summary>Nacash Tree</summary>
 <div align="center">
 
-<img src="IMAGE" width="64">
+<img src="https://github.com/jjohnsnaill/QudMods/blob/main/Wiki/nacashassassin.png" width="64">
 
 <i> "Moss-slick shoots coil at the crown of a slouching trunk like the she-medusa. Air musses them into more disarray." </i>
 
@@ -275,6 +275,38 @@ USE THIS AS A TEMPLATE -->
 | $\textsf{\color{#76cdec}{Mountains}}$ |
 
 ``Rock snail is a mollusk found in the mountains. They boast a sturdy shell and a dazing strike. Despite its speed, They can charge into the player quickly if in reach.``
+
+</div>
+</details>
+
+<details><summary>Scrambling Fungus</summary>
+<div align="center">
+
+<img src="https://github.com/jjohnsnaill/QudMods/blob/main/Wiki/X.png" width="64">
+
+<i> "Currently, this creature lacks a proper description. Until then, this temporary string of sentences will fill the void that is this wiki entry." </i>
+
+ |<img width=30/> ❤️35 <img width=30/>|<img width=30/> 🔷0 <img width=30/>|<img width=30/> ⚫5 <sup>(5-6)</sup><img width=30/>|
+ | :---: | :---: | :---: |
+ |                             ST $\textsf{\color{#76cdec}{15}}$ <sup>(14-16)</sup> | $\textsf{\color{#637dff}{IN}}$ $\textsf{\color{#76cdec}{10}}$ <sup>(9-11)</sup> | $\textsf{\color{#a5bcc5}{QN}}$ 100 | 
+ | $\textsf{\color{#eeff5e}{AG}}$ $\textsf{\color{#76cdec}{15}}$ <sup>(14-16)</sup> | $\textsf{\color{#0bc100}{WI}}$ $\textsf{\color{#76cdec}{22}}$ <sup>(22-23)</sup> | $\textsf{\color{#a5bcc5}{MS}}$ 130 |
+ | $\textsf{\color{#ff7676}{TO}}$ $\textsf{\color{#76cdec}{21}}$ <sup>(20-22)</sup> | $\textsf{\color{#f44bff}{EG}}$ $\textsf{\color{#76cdec}{7}}$ <sup>(6-9)</sup> | $\textsf{\color{#a5bcc5}{MA}}$ 7 |
+
+| LEVEL $\textsf{\color{#76cdec}{18}}$ | FACTION $\textsf{\color{#76cdec}{fungi}}$ |
+| :---: | :---: |
+| $\textsf{\color{#a5bcc5}{ACID RES}}$ 0 | $\textsf{\color{#a5bcc5}{ELEC RES}}$ 0 |
+| $\textsf{\color{#a5bcc5}{COLD RES}}$ 0 | $\textsf{\color{#a5bcc5}{HEAT RES}}$ 0 |
+
+| ABILITIES |
+| :----: |
+| $\textsf{\color{#0bc100}{Corrosive Gas Generation}}$ 10 |
+| $\textsf{\color{#0bc100}{Poison Gas Generation}}$ 10 |
+
+| LOCATION |
+| :----: |
+| $\textsf{\color{#76cdec}{Fungal Biomes}}$ |
+
+``Scrambling Fungus is a fungi found in fungal biomes. They rush at the player with relative speed, spreading a mixture of lethal gas as they move.``
 
 </div>
 </details>
