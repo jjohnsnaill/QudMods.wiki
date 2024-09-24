@@ -213,6 +213,41 @@ USE THIS AS A TEMPLATE -->
 </div>
 </details>
 
+
+<details><summary>Metal Bird</summary>
+<div align="center">
+
+<img src="https://github.com/jjohnsnaill/QudMods/blob/main/Wiki/metalbird.png" width="64">
+
+<i> "Currently, this creature lacks a proper description. Until then, this temporary string of sentences will fill the void that is this wiki entry." </i>
+
+ |<img width=30/> ❤️700 <img width=30/>|<img width=30/> 🔷20 <img width=30/>|<img width=30/> ⚫12 <sup>(12-13)</sup><img width=30/>|
+ | :---: | :---: | :---: |
+ |                             ST $\textsf{\color{#76cdec}{38}}$ <sup>(29-48)</sup> | $\textsf{\color{#637dff}{IN}}$ $\textsf{\color{#76cdec}{19}}$ <sup>(18-20)</sup> | $\textsf{\color{#a5bcc5}{QN}}$ 100 | 
+ | $\textsf{\color{#eeff5e}{AG}}$ $\textsf{\color{#76cdec}{20}}$ <sup>(19-21)</sup> | $\textsf{\color{#0bc100}{WI}}$ $\textsf{\color{#76cdec}{38}}$ <sup>(29-48)</sup> | $\textsf{\color{#a5bcc5}{MS}}$ 125 |
+ | $\textsf{\color{#ff7676}{TO}}$ $\textsf{\color{#76cdec}{38}}$ <sup>(29-48)</sup> | $\textsf{\color{#f44bff}{EG}}$ $\textsf{\color{#76cdec}{17}}$ <sup>(13-22)</sup> | $\textsf{\color{#a5bcc5}{MA}}$ 15 <sup>(10-20)</sup> |
+
+| LEVEL $\textsf{\color{#76cdec}{48}}$ | FACTION $\textsf{\color{#76cdec}{robots}}$ |
+| :---: | :---: |
+| $\textsf{\color{#a5bcc5}{ACID RES}}$ 0 | $\textsf{\color{#a5bcc5}{ELEC RES}}$ -50 |
+| $\textsf{\color{#a5bcc5}{COLD RES}}$ 25 | $\textsf{\color{#a5bcc5}{HEAT RES}}$ 25 |
+
+| ABILITIES |
+| :----: |
+| $\textsf{\color{#0bc100}{Dark Vision}}$ 12 |
+| $\textsf{\color{#0bc100}{Wings}}$ 15 |
+| $\textsf{\color{#0bc100}{Missile Strike}}$ 15 |
+| $\textsf{\color{#76cdec}{Cleave}}$ |
+
+| LOCATION |
+| :----: |
+| $\textsf{\color{#76cdec}{Moon Stair}}$ |
+
+``Metal Bird is a robot found in Moon Stair. They fire down a constant barrage of missiles from the sky, making them especially dangerous in a group.``
+
+</div>
+</details>
+
 <details><summary>Nacash Tree</summary>
 <div align="center">
 
