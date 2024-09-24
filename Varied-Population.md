@@ -279,10 +279,41 @@ USE THIS AS A TEMPLATE -->
 </div>
 </details>
 
+<details><summary>Sap Cap</summary>
+<div align="center">
+
+<img src="https://github.com/jjohnsnaill/QudMods/blob/main/Wiki/shroomy.png" width="64">
+
+<i> "Currently, this creature lacks a proper description. Until then, this temporary string of sentences will fill the void that is this wiki entry." </i>
+
+ |<img width=30/> ❤️15 <img width=30/>|<img width=30/> 🔷0 <img width=30/>|<img width=30/> ⚫4 <sup>(4-5)</sup><img width=30/>|
+ | :---: | :---: | :---: |
+ |                             ST $\textsf{\color{#76cdec}{13}}$ <sup>(12-14)</sup> | $\textsf{\color{#637dff}{IN}}$ $\textsf{\color{#76cdec}{10}}$ <sup>(9-11)</sup> | $\textsf{\color{#a5bcc5}{QN}}$ 100 | 
+ | $\textsf{\color{#eeff5e}{AG}}$ $\textsf{\color{#76cdec}{13}}$ <sup>(12-14)</sup> | $\textsf{\color{#0bc100}{WI}}$ $\textsf{\color{#76cdec}{18}}$ <sup>(17-19)</sup> | $\textsf{\color{#a5bcc5}{MS}}$ 130 |
+ | $\textsf{\color{#ff7676}{TO}}$ $\textsf{\color{#76cdec}{19}}$ <sup>(18-20)</sup> | $\textsf{\color{#f44bff}{EG}}$ $\textsf{\color{#76cdec}{8}}$ <sup>(7-9)</sup> | $\textsf{\color{#a5bcc5}{MA}}$ 4 <sup>(4-5)</sup> |
+
+| LEVEL $\textsf{\color{#76cdec}{4}}$ | FACTION $\textsf{\color{#76cdec}{fungi}}$ |
+| :---: | :---: |
+| $\textsf{\color{#a5bcc5}{ACID RES}}$ 0 | $\textsf{\color{#a5bcc5}{ELEC RES}}$ 0 |
+| $\textsf{\color{#a5bcc5}{COLD RES}}$ 0 | $\textsf{\color{#a5bcc5}{HEAT RES}}$ 0 |
+
+| ABILITIES |
+| :----: |
+| $\textsf{\color{#76cdec}{X}}$ |
+
+| LOCATION |
+| :----: |
+| $\textsf{\color{#76cdec}{Fungal Biomes}}$ |
+
+``Sap Cap is a fungi found in fungal biomes. It is relatively harmless, however its attacks can cause the player to become stuck, making them more of a threat when combined with other creatures.``
+
+</div>
+</details>
+
 <details><summary>Scrambling Fungus</summary>
 <div align="center">
 
-<img src="https://github.com/jjohnsnaill/QudMods/blob/main/Wiki/X.png" width="64">
+<img src="https://github.com/jjohnsnaill/QudMods/blob/main/Wiki/toxicshroomy.png" width="64">
 
 <i> "Currently, this creature lacks a proper description. Until then, this temporary string of sentences will fill the void that is this wiki entry." </i>
 
