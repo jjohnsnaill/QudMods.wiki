@@ -273,7 +273,7 @@ USE THIS AS A TEMPLATE -->
 
 | LOCATION |
 | :----: |
-| $\textsf{\color{#76cdec}{X}}$ |
+| $\textsf{\color{#76cdec}{Lairs}}$ |
 
 ``Lad is a newly sentient being and fish found rarely from lair secrets, with a higher chance from secrets shared by mysterious strangers. They are unique as there is only one in all of Qud, and every faction in Qud loves them. You wouldn't hurt this little guy, would you?``
 
