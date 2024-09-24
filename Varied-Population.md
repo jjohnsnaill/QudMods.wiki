@@ -275,7 +275,7 @@ USE THIS AS A TEMPLATE -->
 | :----: |
 | $\textsf{\color{#76cdec}{Lairs}}$ |
 
-``Lad is a newly sentient being and fish found rarely from lair secrets, with a higher chance from secrets shared by mysterious strangers. They are unique as there is only one in all of Qud, and every faction in Qud loves them. You wouldn't hurt this little guy, would you?``
+``Lad is a newly sentient being found rarely from lair secrets, with a higher chance from secrets shared by mysterious strangers. They are unique as there is only one in all of Qud, and every faction in Qud loves them. You wouldn't hurt this little guy, would you?``
 
 </div>
 </details>
@@ -308,7 +308,7 @@ USE THIS AS A TEMPLATE -->
 | :----: |
 | $\textsf{\color{#76cdec}{Salt Marsh}}$ |
 
-``Marsh Frog is an amphibian found in salt marshes. They emit a mild light from their lilypad head.``
+``Marsh Frog is an amphibian found in salt marshes. They emit a mild light from their lilypad head. They are liked by flowers.``
 
 </div>
 </details>
