@@ -246,6 +246,41 @@ USE THIS AS A TEMPLATE -->
 </div>
 </details>
 
+<details><summary>Lad</summary>
+<div align="center">
+
+<img src="https://github.com/jjohnsnaill/QudMods/blob/main/Wiki/lad.png" width="64">
+
+<i> "Currently, this creature lacks a proper description. Until then, this temporary string of sentences will fill the void that is this wiki entry." </i>
+
+ |<img width=30/> ❤️20 <img width=30/>|<img width=30/> 🔷0 <img width=30/>|<img width=30/> ⚫14 <img width=30/>|
+ | :---: | :---: | :---: |
+ |                             ST $\textsf{\color{#76cdec}{12}}$ | $\textsf{\color{#637dff}{IN}}$ $\textsf{\color{#76cdec}{12}}$ | $\textsf{\color{#a5bcc5}{QN}}$ 100 | 
+ | $\textsf{\color{#eeff5e}{AG}}$ $\textsf{\color{#76cdec}{16}}$ | $\textsf{\color{#0bc100}{WI}}$ $\textsf{\color{#76cdec}{32}}$ | $\textsf{\color{#a5bcc5}{MS}}$ 100 |
+ | $\textsf{\color{#ff7676}{TO}}$ $\textsf{\color{#76cdec}{16}}$ | $\textsf{\color{#f44bff}{EG}}$ $\textsf{\color{#76cdec}{32}}$ | $\textsf{\color{#a5bcc5}{MA}}$ 12 |
+
+| LEVEL $\textsf{\color{#76cdec}{1}}$ | FACTION $\textsf{\color{#76cdec}{newly sentient beings}}$ |
+| :---: | :---: |
+| $\textsf{\color{#a5bcc5}{ACID RES}}$ 0 | $\textsf{\color{#a5bcc5}{ELEC RES}}$ 0 |
+| $\textsf{\color{#a5bcc5}{COLD RES}}$ 0 | $\textsf{\color{#a5bcc5}{HEAT RES}}$ 0 |
+
+| ABILITIES |
+| :----: |
+| $\textsf{\color{#0bc100}{Dark Vision}}$ 6 |
+| $\textsf{\color{#76cdec}{Dodge}}$ |
+| $\textsf{\color{#76cdec}{Inspiring Presence}}$ |
+| $\textsf{\color{#76cdec}{Submersion}}$ |
+
+| LOCATION |
+| :----: |
+| $\textsf{\color{#76cdec}{X}}$ |
+
+``Lad is a newly sentient being and fish found rarely from lair secrets, with a higher chance from secrets shared by mysterious strangers. They are unique as there is only one in all of Qud, and every faction in Qud loves them. You wouldn't hurt this little guy, would you?``
+
+</div>
+</details>
+
+
 <details><summary>Marsh Frog</summary>
 <div align="center">
 
