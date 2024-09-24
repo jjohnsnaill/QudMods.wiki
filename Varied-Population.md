@@ -105,7 +105,7 @@ USE THIS AS A TEMPLATE -->
 | :----: |
 | $\textsf{\color{#76cdec}{Moon Stair}}$ |
 
-``Astral frog is an amphibian found in Moon Stair. They inflict Phased on anything they hit with their Phasing Tongue mutation, making them dangerous next to typically phased creatures. Their bite deals unavoidable damage.``
+``Astral frog is an amphibian found in Moon Stair. They inflict Phased on anything they hit with their Phasing Tongue mutation. Their bite deals unavoidable damage.``
 
 </div>
 </details>
