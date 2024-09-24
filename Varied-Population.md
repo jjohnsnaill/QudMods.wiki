@@ -213,6 +213,37 @@ USE THIS AS A TEMPLATE -->
 </div>
 </details>
 
+<details><summary>Marsh Frog</summary>
+<div align="center">
+
+<img src="https://github.com/jjohnsnaill/QudMods/blob/main/Wiki/lilypadfrog.png" width="64">
+
+<i> "Currently, this creature lacks a proper description. Until then, this temporary string of sentences will fill the void that is this wiki entry." </i>
+
+ |<img width=30/> ❤️12 <img width=30/>|<img width=30/> 🔷1 <img width=30/>|<img width=30/> ⚫6 <sup>(6-7)</sup><img width=30/>|
+ | :---: | :---: | :---: |
+ |                             ST $\textsf{\color{#76cdec}{14}}$ <sup>(13-15)</sup> | $\textsf{\color{#637dff}{IN}}$ $\textsf{\color{#76cdec}{5}}$ <sup>(5-6)</sup> | $\textsf{\color{#a5bcc5}{QN}}$ 100 | 
+ | $\textsf{\color{#eeff5e}{AG}}$ $\textsf{\color{#76cdec}{18}}$ <sup>(17-19)</sup> | $\textsf{\color{#0bc100}{WI}}$ $\textsf{\color{#76cdec}{5}}$ <sup>(5-6)</sup> | $\textsf{\color{#a5bcc5}{MS}}$ 100 |
+ | $\textsf{\color{#ff7676}{TO}}$ $\textsf{\color{#76cdec}{14}}$ <sup>(13-15)</sup> | $\textsf{\color{#f44bff}{EG}}$ $\textsf{\color{#76cdec}{7}}$ <sup>(7-8)</sup> | $\textsf{\color{#a5bcc5}{MA}}$ -2 |
+
+| LEVEL $\textsf{\color{#76cdec}{2}}$ | FACTION $\textsf{\color{#76cdec}{frogs}}$ |
+| :---: | :---: |
+| $\textsf{\color{#a5bcc5}{ACID RES}}$ 0 | $\textsf{\color{#a5bcc5}{ELEC RES}}$ 0 |
+| $\textsf{\color{#a5bcc5}{COLD RES}}$ -25 | $\textsf{\color{#a5bcc5}{HEAT RES}}$ 0 |
+
+| ABILITIES |
+| :----: |
+| $\textsf{\color{#0bc100}{Dark Vision}}$ 4 |
+| $\textsf{\color{#76cdec}{Swimming}}$ |
+
+| LOCATION |
+| :----: |
+| $\textsf{\color{#76cdec}{Salt Marsh}}$ |
+
+``Marsh Frog is an amphibian found in salt marshes. They emit a mild light from their lilypad head.``
+
+</div>
+</details>
 
 <details><summary>Metal Bird</summary>
 <div align="center">
@@ -243,7 +274,7 @@ USE THIS AS A TEMPLATE -->
 | :----: |
 | $\textsf{\color{#76cdec}{Moon Stair}}$ |
 
-``Metal Bird is a robot found in Moon Stair. They fire down a constant barrage of missiles from the sky, making them especially dangerous in a group.``
+``Metal Bird is a robot found in Moon Stair. They fire down a constant barrage of missiles from the sky, making them especially dangerous in a group. As they are a winged creature - specifically, a form of bird - they get along with birds.``
 
 </div>
 </details>
