@@ -77,6 +77,39 @@ USE THIS AS A TEMPLATE -->
 </div>
 </details>
 
+<details><summary>Astral Frog</summary>
+<div align="center">
+
+<img src="https://github.com/jjohnsnaill/QudMods/blob/main/Wiki/astralfrog.png" width="64">
+
+<i> "Currently, this creature lacks a proper description. Until then, this temporary string of sentences will fill the void that is this wiki entry." </i>
+
+ |<img width=30/> ❤️50 <img width=30/>|<img width=30/> 🔷3 <img width=30/>|<img width=30/> ⚫10 <sup>(8-13)</sup><img width=30/>|
+ | :---: | :---: | :---: |
+ |                             ST $\textsf{\color{#76cdec}{20}}$ <sup>(17-23)</sup> | $\textsf{\color{#637dff}{IN}}$ $\textsf{\color{#76cdec}{10}}$ <sup>(8-13)</sup> | $\textsf{\color{#a5bcc5}{QN}}$ 100 | 
+ | $\textsf{\color{#eeff5e}{AG}}$ $\textsf{\color{#76cdec}{26}}$ <sup>(21-31)</sup> | $\textsf{\color{#0bc100}{WI}}$ $\textsf{\color{#76cdec}{10}}$ <sup>(8-13)</sup> | $\textsf{\color{#a5bcc5}{MS}}$ 100 |
+ | $\textsf{\color{#ff7676}{TO}}$ $\textsf{\color{#76cdec}{18}}$ <sup>(17-19)</sup> | $\textsf{\color{#f44bff}{EG}}$ $\textsf{\color{#76cdec}{13}}$ <sup>(11-16)</sup> | $\textsf{\color{#a5bcc5}{MA}}$ 1 <sup>(0-2)</sup> |
+
+| LEVEL $\textsf{\color{#76cdec}{29}}$ | FACTION $\textsf{\color{#76cdec}{frogs}}$ |
+| :---: | :---: |
+| $\textsf{\color{#a5bcc5}{ACID RES}}$ 0 | $\textsf{\color{#a5bcc5}{ELEC RES}}$ 0 |
+| $\textsf{\color{#a5bcc5}{COLD RES}}$ -25 | $\textsf{\color{#a5bcc5}{HEAT RES}}$ 0 |
+
+| ABILITIES |
+| :----: |
+| $\textsf{\color{#0bc100}{Dark Vision}}$ 4 |
+| $\textsf{\color{#0bc100}{Phasing Tongue}}$ 10 |
+| $\textsf{\color{#76cdec}{Jump}}$ |
+
+| LOCATION |
+| :----: |
+| $\textsf{\color{#76cdec}{Moon Stair}}$ |
+
+``Astral frog is an amphibian found in Moon Stair. They inflict Phased on anything they hit with their Phasing Tongue mutation, making them dangerous next to typically phased creatures. Their bite deals unavoidable damage.``
+
+</div>
+</details>
+
 <details><summary>Banana Slug</summary>
 <div align="center">
 
@@ -339,7 +372,7 @@ USE THIS AS A TEMPLATE -->
 | :----: |
 | $\textsf{\color{#76cdec}{Underground}}$ |
 
-``Prime Shape is a highly entropic being found in strata 60. It is a highly dangerous creature that can very quickly end the player's run if engaged. By default, they are very friendly towards the player, and is not a threat unless provoked. Exercise extreme caution when engaging them.``
+``Prime Shape is a highly entropic being found in strata 60. It is a highly dangerous creature that can very quickly end the player's run if engaged. By default, they are very friendly towards the player, and is not a threat unless provoked. Their unique mutation, Collapse, causes an explosion similar to a weaker neutron flux. Exercise extreme caution when engaging them.``
 
 </div>
 </details>
