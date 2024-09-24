@@ -244,6 +244,40 @@ USE THIS AS A TEMPLATE -->
 </div>
 </details>
 
+<details><summary>Prime Shape</summary>
+<div align="center">
+
+<img src="https://github.com/jjohnsnaill/QudMods/blob/main/Wiki/primeshape.png" width="64">
+
+<i> "Conceptualized in a foreign dreamscape, potentialities bubble and swell within the strewn planar lattice. Words dare not entertain the thought of such a creation, lest the burden of understanding sit atop a now weary armature. Unbeknownst to the psychic wretches of old, the quantum gates swing wide." </i>
+
+ |<img width=30/> ❤️1500 <img width=30/>|<img width=30/> 🔷18 <img width=30/>|<img width=30/> ⚫54 <sup>(51-58)</sup><img width=30/>|
+ | :---: | :---: | :---: |
+ |                             ST $\textsf{\color{#76cdec}{43}}$ <sup>(37-50)</sup> | $\textsf{\color{#637dff}{IN}}$ $\textsf{\color{#76cdec}{43}}$ <sup>(37-50)</sup> | $\textsf{\color{#a5bcc5}{QN}}$ 100 | 
+ | $\textsf{\color{#eeff5e}{AG}}$ $\textsf{\color{#76cdec}{43}}$ <sup>(37-50)</sup> | $\textsf{\color{#0bc100}{WI}}$ $\textsf{\color{#76cdec}{43}}$ <sup>(37-50)</sup> | $\textsf{\color{#a5bcc5}{MS}}$ 200 |
+ | $\textsf{\color{#ff7676}{TO}}$ $\textsf{\color{#76cdec}{43}}$ <sup>(37-50)</sup> | $\textsf{\color{#f44bff}{EG}}$ $\textsf{\color{#76cdec}{35}}$ <sup>(29-42)</sup> | $\textsf{\color{#a5bcc5}{MA}}$ 17 <sup>(14-21)</sup> |
+
+| LEVEL $\textsf{\color{#76cdec}{60}}$ | FACTION $\textsf{\color{#76cdec}{highly entropic beings}}$ |
+| :---: | :---: |
+| $\textsf{\color{#a5bcc5}{ACID RES}}$ 0 | $\textsf{\color{#a5bcc5}{ELEC RES}}$ 0 |
+| $\textsf{\color{#a5bcc5}{COLD RES}}$ 0 | $\textsf{\color{#a5bcc5}{HEAT RES}}$ 0 |
+
+| ABILITIES |
+| :----: |
+| $\textsf{\color{#0bc100}{Collapse}}$ 10 |
+| $\textsf{\color{#0bc100}{Sunder Mind}}$ 10 |
+| $\textsf{\color{#0bc100}{Mass Mind}}$ 10 |
+| $\textsf{\color{#0bc100}{Clairvoyence}}$ 10 |
+
+| LOCATION |
+| :----: |
+| $\textsf{\color{#76cdec}{Underground}}$ |
+
+``Prime Shape is a highly entropic being found in strata 60. It is a highly dangerous creature that can very quickly end the player's run if engaged. By default, they are very friendly towards the player, and is not a threat unless provoked. Exercise extreme caution when engaging them.``
+
+</div>
+</details>
+
 <details><summary>Rock Snail</summary>
 <div align="center">
 
