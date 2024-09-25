@@ -407,7 +407,7 @@ USE THIS AS A TEMPLATE -->
 | :----: |
 | $\textsf{\color{#76cdec}{Underground}}$ |
 
-``Prime Shape is a highly entropic being found in strata 60. It is a highly dangerous creature that can very quickly end the player's run if engaged. By default, they are very friendly towards the player, and is not a threat unless provoked. Their unique mutation, Collapse, causes an explosion similar to a weaker neutron flux. Exercise extreme caution when engaging them.``
+``Prime Shape is a highly entropic being found in strata 50 and below. It is a highly dangerous creature that can very quickly end the player's run if engaged. By default, they are very friendly towards the player, and is not a threat unless provoked. Their unique mutation, Collapse, causes an explosion similar to a weaker neutron flux. Exercise extreme caution when engaging them.``
 
 </div>
 </details>
