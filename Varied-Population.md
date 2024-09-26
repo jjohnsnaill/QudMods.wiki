@@ -601,6 +601,7 @@ Legendary trolls can be encountered 11+ strata deep at a 4% chance per zone, or 
 <tr><td>Who Follows the Windy Path</td><td>Tactics, Longstrider, Charge, Acrobatics, Spry
 <br>Wings 10 and Jump; or Heightened Quickness 10 and Adrenal Control 10</td></tr>
 <tr><td>$\textsf{\color{#f44bff}{Who Mastered the Art}}$</td><td>Two-handed or gigantic long blade, various long blade skills</td></tr>
+<tr><td>$\textsf{\color{#a5bcc5}{Who Hunts Game}}$</td><td>Swarm rack, various rifle and heavy weapon skills</td></tr>
 
 </details></table></ul></div>
 
